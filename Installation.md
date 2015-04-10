@@ -2,6 +2,9 @@
 
 Mount the control box in a dry place with some air flow (not packed in insulation), which is relative free of vibrations.
 
+## Configure the control box
+
+Boot the box, and hit ctrl-alt-f1 to enter the config interface.
 
 # Cameras
 
@@ -25,4 +28,9 @@ Physically, the pressure sensor uses 3 conductors, which are 12V (red), data (gr
 
 In /etc/em.conf (control box config), set the pressure sensor minimum voltage such that when the hydraulics are idle, the user interface for the PSI is green, indicating a low pressure, just above zero. This usually means setting psi_vmin = 0.9V
 
+
+# GPS
+GPS installation is done on the mast, or on the underside of the roof of a vessel. Test the GPS response for a few minutes in the user interface before securing the GPS fully. The GPS also needs to be clear of other radio frequency devices such as  VHF , Radar , Sat phones and other GPS units. Again the wire should be installed clean and tight on its run into the wheel house. Crimp the GPS wires as follows to connect to the box.
+
+GPS TX (Grey) - Control box RX (White)
 
