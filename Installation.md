@@ -1,5 +1,7 @@
 # Control Box
 
+The control box runs a custom linux ["Karpix"](https://github.com/Ecotrust-Canada/em-karpix-env) after its packager.
+
 Mount the control box in a dry place with some air flow (not packed in insulation), which is relative free of vibrations.
 
 ## Configure the control box
@@ -33,4 +35,3 @@ In /etc/em.conf (control box config), set the pressure sensor minimum voltage su
 GPS installation is done on the mast, or on the underside of the roof of a vessel. Test the GPS response for a few minutes in the user interface before securing the GPS fully. The GPS also needs to be clear of other radio frequency devices such as  VHF , Radar , Sat phones and other GPS units. Again the wire should be installed clean and tight on its run into the wheel house. Crimp the GPS wires as follows to connect to the box.
 
 GPS TX (Grey) - Control box RX (White)
-
