@@ -17,3 +17,12 @@ The codec and resolution stuff should match your current camera. We do have scre
 
 You might want to connect a camera to your router or switch and view that from your laptop before you go. You'll have to set your laptop's LAN IP to 1.1.1.8 or similar and netmask to 255.255.255.0 . A gateway IP setting is not needed as your 1.1.1 network won't have internet.
 
+# Pressure sensor
+
+The pressure sensor must be tapped into the vessel's hydraulic system, at a point where there is a strong enough pressure response to register when the crew is fishing (hauling with the hydraulic system). Once the sensor is installed, test the response running the hauler and watching the pressure response in the control box user interface. You should see at least 200 PSI difference between idle and hauling states.
+
+Physically, the pressure sensor uses 3 conductors, which are 12V (red), data (green or white), and ground (black). These need to be wired to the control box 12V (pin 1), data in (pin 3), and ground (pin4) respectively. The pressure sensor should be soldered into a cable which runs to the control box, and crimped on the control box end with a Molex connector. After soldering the 3 conductors of the pressure sensor to the cable, ensure they can't touch by covering the solder with heat shrink or tape. Then seal the entire junction with self bonding waterproof tape.
+
+In /etc/em.conf (control box config), set the pressure sensor minimum voltage such that when the hydraulics are idle, the user interface for the PSI is green, indicating a low pressure, just above zero. This usually means setting psi_vmin = 0.9V
+
+
