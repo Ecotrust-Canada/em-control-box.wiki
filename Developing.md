@@ -1,11 +1,4 @@
 
-## Basic Administration
-
-Boot the box using the power switch. Once the user interface appears, hold CTRL and ALT, and type F1. A password prompt will appear, use:
-
-## The "em" command
-
-
 # Disk Layout
 
 The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk contains at least 2 partitions, labelled BOOT and VAR. Boxes with a development environment installed also have a DEV partition. The purpose of these is as follows:
