@@ -1,4 +1,13 @@
 
+# Administration
+From the user interface, and hit ctrl-alt-f1 to enter the administration prompt.
+
+## The EM Command
+
+
+## Inspecting disks
+To see if all the disks are there with "fdisk -l". Each disk is identified by a device ID, such as /dev/sda, /dev/sdb, or /dev/sdc
+
 ## How To Update A Control Box Software Image
 
 Download an image. For example: em-2.2.12.bz
