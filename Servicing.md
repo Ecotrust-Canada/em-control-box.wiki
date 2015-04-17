@@ -1,6 +1,7 @@
 
 # Administration
 From the user interface, and hit ctrl-alt-f1 to enter the administration prompt.
+At any time, hit ctrl-alt-f2 to go back to the user interface.
 
 ## The EM Command
 
