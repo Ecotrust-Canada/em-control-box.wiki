@@ -35,6 +35,9 @@ In /etc/em.conf (control box config), set the pressure sensor minimum voltage su
 # GPS
 GPS installation is done on the mast, or on the underside of the roof of a vessel. Test the GPS response for a few minutes in the user interface before securing the GPS fully. The GPS also needs to be clear of other radio frequency devices such as  VHF , Radar , Sat phones and other GPS units. Again the wire should be installed clean and tight on its run into the wheel house. Crimp the GPS wires as follows to connect to the box.
 
+[data sheet](http://static.garmincdn.com/pumac/GPS_19x_HVS_Tech_Specs_EN.pdf)
+
+
 ```
 GPS TX (Grey) - Control box RX (White), pin 3
 GPS RX (White) - Control box TRX (Blue), pin 2
