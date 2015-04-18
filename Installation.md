@@ -30,6 +30,7 @@ Physically, the pressure sensor uses 3 conductors, which are 12V (red), data (gr
 
 In /etc/em.conf (control box config), set the pressure sensor minimum voltage such that when the hydraulics are idle, the user interface for the PSI is green, indicating a low pressure, just above zero. This usually means setting psi_vmin = 0.9V
 
+[data sheet](http://www.mouser.com/ProductDetail/Measurement-Specialties-Inc/MSP-300-2K5-P-4-N-1/?qs=Pz4gaf3%252b8zwHVhQgyhiCpw%3D%3D)
 
 # GPS
 GPS installation is done on the mast, or on the underside of the roof of a vessel. Test the GPS response for a few minutes in the user interface before securing the GPS fully. The GPS also needs to be clear of other radio frequency devices such as  VHF , Radar , Sat phones and other GPS units. Again the wire should be installed clean and tight on its run into the wheel house. Crimp the GPS wires as follows to connect to the box.
@@ -40,4 +41,3 @@ GPS RX (White) - Control box TRX (Blue), pin 2
 GPS PWR (Red) - Control box PWR (Yellow), pin 1
 GPS GND, etc (Black, Purple, Orange, Orange/white striped) - Control box GND (Black), pin 4
 ```
-
