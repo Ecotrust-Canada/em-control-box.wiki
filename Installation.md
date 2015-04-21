@@ -12,7 +12,11 @@ Boot the box, and hit ctrl-alt-f1 to enter the config interface.
 
 We use ACTI D51 compatible POE IP Cameras. They are powered by a POE switch, which connects them to the control box Ethernet port as well.
 
-For configuration the cameras have a web interface.
+For configuration the cameras have a web interface, as follows:
+1. Host: Set "Host Name" and "Camera Name" to "cam1", "cam2", "cam3" or "cam4" depending on the camera index.
+2. Date & Time: Set the "SNTP/NTP Server" to "1.1.1.9" and "Sync Time" to "1 Hour"
+3. Network -> RTP: Set both "RTSP Authentication" and "RTP B2 Frame" to "Disabled"
+4. IP Settings -> Connection Type: Choose "Static IP Address", and set "IP Address" to "1.1.1.N" where N is your camera index. Set "Subnet Mask" to "255.255.255.0". Set "Gateway" to "1.1.1.254"
 
 ## The POE Camera network
 
