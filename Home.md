@@ -2,7 +2,7 @@ Welcome to the em-control-box wiki!
 
 These pages contain the documentation for our Electronic monitoring system.
 
-## A note on versioning
+## Version Numbers
 
 Some instructions in this wiki only apply to specific versions of the hardware or software, and such cases will be noted. Currently two hardware (Control Box) version numbers are deployed, noted as V1XX and V2XX. Two major versions of the software exist noted as (SW V1) and (SW V2).
 
