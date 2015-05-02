@@ -1,5 +1,5 @@
 
-This page contains Legacy Software Instructions (Software versions 1.2.3 and prior)
+This page contains Legacy Software Instructions (EM1) This specifically refers to software versions 1.2.3 and prior)
 
 ## How to Clone a New Control Box Software Image
 
