@@ -12,7 +12,8 @@ Bring extra sensors and an extra control box if travelling far.
 * GPS aerial
 * Pressure sensor, with sensor cable
 * RFID scanner, with sensor cable
-* CCTV camera with BNC connection, coax cable, power cable
+* For V2XX systems, Ethernet cable, digital cameras, ethernet cable, rj45 connectors, Camswitch (Poe switch)
+* For V1XX systems, CCTV camera with BNC connection, coax cable, power cable
 
 # When Installing An EM System, Remember To:
 
