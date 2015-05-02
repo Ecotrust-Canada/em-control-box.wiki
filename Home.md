@@ -2,6 +2,10 @@ Welcome to the em-control-box wiki!
 
 These pages contain the documentation for our Electronic monitoring system.
 
+## A note on versioning
+
+Some instructions in this wiki only apply to specific versions of the hardware or software, and such cases will be noted. Currently two hardware (Control Box) version numbers are deployed, noted as V1XX and V2XX. Two major versions of the software exist noted as (SW V1) and (SW V2).
+
 ## For Technicians
 
 The technician Wiki pages are designed to provide support to the Ecotrust Technician during EM Box Installation and service. Sensor troubleshooting and the linux commands needed to maintain a system which collects data effectivly are covered in this wiki. You will also find wiring diagrams related to the system and sensors included within this guide.
