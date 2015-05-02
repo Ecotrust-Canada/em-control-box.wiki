@@ -1,6 +1,6 @@
 # Control Box
 
-See also (Installation Checklist)[Installation Checklist]
+See also [Installation Checklist](Installation Checklist)
 
 The control box runs a custom linux ["Karpix"](https://github.com/Ecotrust-Canada/em-karpix-env) after its packager.
 
