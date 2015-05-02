@@ -2,21 +2,15 @@ Command        | Description
  ------------- |:-------------:
 em –help | gives all commands.
 fdisk - l | finds a disk
-
 sfdisk | lists all disks (including boot disk) eg /dev/sda and /dev/sdb
-
 em installem  /dev/sdb 2.2.2 | Boots from install disk.  Sdb needs to be os disk, will be 30gb. 2.2.2 needs to be most recent version of software.
-
 em stop | stops em processors, do this before updating software.
-
 em resetgps | command for setting up GPS after first time plugged in.
-
 em format /dev/sda 111 | Formatting a new disk for use.  111 is number to give to disk
 
 ## Other Control Box Commands
 
 systemct1 restart em-rec.service | reboots system without turning off.
-
 Ctrl alt f1 | closes the user interface
 
 Ctrl alt f2 | opens user interface
