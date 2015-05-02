@@ -5,4 +5,4 @@ The software is tested on an x86 platform with serial ports, and an arduino conn
 
 # Electrical Specs
 
-[Resistor Board](https://upverter.com/countable/c0d466925d7fcef8/Ecotrust-Control-Box-Resistor-Board/)
+[Resistor Board](https://upverter.com/countable/c0d466925d7fcef8/Ecotrust-Control-Box-Resistor-Board/) - A resist
