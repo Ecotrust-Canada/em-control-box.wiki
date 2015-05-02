@@ -2,9 +2,25 @@ Welcome to the em-control-box wiki!
 
 These pages contain the documentation for our Electronic monitoring system.
 
+## For Technicians
+
+The technician Wiki pages are designed to provide support to the Ecotrust Technician during EM Box Installation and service. Sensor troubleshooting and the linux commands needed to maintain a system which collects data effectivly are covered in this wiki. You will also find wiring diagrams related to the system and sensors included within this guide.
+
+The EM system consists of a control box and several peripherals. This document will list a set of tools recommended for use in an EM installation kit. It describes the connectivity required for a functioning EM system, and suggests a workflow for troubleshooting issues encountered during installation.
+
+We hope that any problems that arise can be addressed with the help of this manual. In the case of an event not covered or clearly in this manual, please contact your port supervisor, lead technician or development team. Contact numbers should be provided in the back of this guide. 
+
+Thank you for helping Ecotrust provide service that exceeds standards in the electronic monitoring industry.
+
+Good Luck. Have fun!
+
 [Installation](Installation) - steps for outfitting a new boat with a sensor system and control box.
 
 [Servicing](Servicing) - useful knowledge for technicians who maintain systems on boats.
+
+## For Developers
+
+The Electronic Monitoring System is open sourced under the GPL, with code publicly available in this GitHub repository. Check out the project homepage for basic information on building the software.
 
 [Developing](Developing) - more technical docs for those who work on the EM Control Box Software, and as a reference to technicians.
 
