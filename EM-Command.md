@@ -1,9 +1,7 @@
-
-em –help
-gives all commands.
-
-fdisk - l
-finds a disk
+Tables        | Are           
+ ------------- |:-------------:
+em –help | gives all commands.
+fdisk - l | finds a disk
 
 sfdisk
 lists all disks (including boot disk) eg /dev/sda and /dev/sdb
