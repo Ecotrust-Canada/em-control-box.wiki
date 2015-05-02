@@ -18,6 +18,10 @@ Good Luck. Have fun!
 
 [Servicing](Servicing) - useful knowledge for technicians who maintain systems on boats.
 
+[Troubleshooting](Troubleshooting) - common issues and resolutions.
+
+[Legacy](Legacy) - extra docs specific to our legacy software
+
 ## For Developers
 
 The Electronic Monitoring System is open sourced under the GPL, with code publicly available in this GitHub repository. Check out the project homepage for basic information on building the software.
