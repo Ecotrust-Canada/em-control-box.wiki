@@ -1,8 +1,14 @@
 # Control Box
 
+See also (Installation Checklist)[Installation Checklist]
+
 The control box runs a custom linux ["Karpix"](https://github.com/Ecotrust-Canada/em-karpix-env) after its packager.
 
 Mount the control box in a dry place with some air flow (not packed in insulation), which is relative free of vibrations.
+
+When installing a control box, Make sure to consult with the vessel owner and arrange a spot on the vessel for good placement. Clean and clear, away from moisture and high traffic areas to avoid accidents involving wires being pulled or damage to the control box. The Em box should be tied down or metal lashing strips could be used to keep it in place. This spot must have a power source close to avoid extending the EM box converter. 
+
+All sensors should be labeled with a permanent marker and white electrical tape. The EM box AC Adapter (on applicable models) should be taped at the plug on the brick as they fall out. Extra wires should be coiled up and taped, then hung somewhere safe and out of the way. Zip ties and wire cable holds are great to keep wires in place and looking nice. Any monitor and USB extenders should be taped or tied, to prevent disconnection at sea.
 
 ## Configure the control box
 
