@@ -16,7 +16,11 @@ systemct1 restart em-rec.service | reboots system without turning off.
 Ctrl alt f1 | closes the user interface
 Ctrl alt f2 | opens user interface
 Ctrl alt backspace | RESETS EM sensors from inside user interface
+
 ## Other Useful Linux Commands
+
+Command        | Description           
+ ------------- |:-------------:
 vi /var/em/em.conf | opens setup file for boat name etc.. Use i to edit.
 :wq | saves changes to above file
 cd /mnt | Change  directory
