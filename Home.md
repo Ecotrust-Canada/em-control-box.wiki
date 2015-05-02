@@ -8,4 +8,4 @@ These pages contain the documentation for our Electronic monitoring system.
 
 [Developing](Developing) - more technical docs for those who work on the EM Control Box Software, and as a reference to technicians.
 
-[Assembling](Assembling)
+[Assembling](Assembling) - information pertaining to the hardware on which the EM software is intended to run.
