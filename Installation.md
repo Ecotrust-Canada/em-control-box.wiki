@@ -58,3 +58,7 @@ GPS RX (White) - Control box TRX (Blue), pin 2
 GPS PWR (Red) - Control box PWR (Yellow), pin 1
 GPS GND, etc (Black, Purple, Orange, Orange/white striped) - Control box GND (Black), pin 4
 ```
+
+# RFID
+
+The RFID reader should be mounted to a solid surface in a sheltered spot under the railing. The wire should face the bow of the vessel not the top of the rail to prevent water entry into the reader. The reader is in-cased in epoxy resin and has a good seal, however the wire can expand and contract from temperature and wear and tear leading to an eventual breach. Wire from the reader which is run into the wheelhouse must be secured under the railing for protection. Again zip ties and tape work well. Protective hose is a good option for extra damage control at the reader that is exposed to the most traffic in the work area (under the checker ).
