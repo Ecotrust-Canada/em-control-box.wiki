@@ -1,4 +1,4 @@
-# Things to Bring With You
+# What You Need for Installing
 
 Bring extra sensors and an extra control box if travelling far.
 
@@ -14,7 +14,7 @@ Bring extra sensors and an extra control box if travelling far.
 * RFID scanner, with sensor cable
 * CCTV camera with BNC connection, coax cable, power cable
 
-# Things To Remember To Do.
+# When Installing An EM System, Remember To:
 
 * Connect EM power (12V direct or AC adapter to 110V)
 * Identify and connect peripheral cables (GPS, PSI, cameras, RFID) as applicable
