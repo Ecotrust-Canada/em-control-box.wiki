@@ -11,7 +11,7 @@ If removing and replacing the drive does not work then swap the HDD. If this doe
 Ensure VGA cable is fixed securely at back of control box and screen. If no change there is also a short VGA cable internally within the control box which should be checked.
 Test if it is the monitor at fault by either connecting a different monitor to the control box, or trying a different connection into the monitor.
 
-## Camera screen blue/frozen (SW V1)
+## Camera screen blue/frozen (EM1)
 Ensure there is power to the Ethernet switch and lights can be seen next to all cables in/out of the switch. If all lights are present and correct use the keyboard command Ctrl-Alt-Del to refresh the user screen.  If lights are missing check the cable and connections into the cameras to ensure the cable isn’t broken or pinched and the camera is connected securely, a cable tester could be used if available.
 If all connections and cable are fine then try the command ping then the cameras IP address (eg ping 1.1.1.1) which will list what data is being received from the camera.
 If no data is being received try connecting a different camera to check if it is an internal camera error.  
@@ -37,7 +37,7 @@ Test the connections from the amp to the control box are plugged securely. Ensur
 View the horn to make sure it is not damaged. 
 
 
-## "Using OS Disk" error message (SW V1)
+## "Using OS Disk" error message (EM1)
 
 If the OS drive is full, that means the system's been running with no data drive.
 
