@@ -8,7 +8,7 @@ The technician Wiki pages are designed to provide support to the Ecotrust Techni
 
 The EM system consists of a control box and several peripherals. This document will list a set of tools recommended for use in an EM installation kit. It describes the connectivity required for a functioning EM system, and suggests a workflow for troubleshooting issues encountered during installation.
 
-We hope that any problems that arise can be addressed with the help of this manual. In the case of an event not covered or clearly in this manual, please contact your port supervisor, lead technician or development team. Contact numbers should be provided in the back of this guide. 
+We hope that any problems that arise can be addressed with the help of this manual. In the case of an event not covered or clearly in this manual, please contact your port supervisor, lead technician or development team. 
 
 Thank you for helping Ecotrust provide service that exceeds standards in the electronic monitoring industry.
 
