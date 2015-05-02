@@ -1,4 +1,6 @@
 
+Also see the [Servicing Checklist](https://github.com/Ecotrust-Canada/em-control-box/wiki/Servicing-Checklist)
+
 # Administration
 From the user interface, and hit ctrl-alt-f1 to enter the administration prompt.
 At any time, hit ctrl-alt-f2 to go back to the user interface.
@@ -74,3 +76,18 @@ Be careful to enter the above command exactly, as deviations of it could cause i
 ```
 mv /var/em/data/* /mnt/data/
 ```
+
+## Camera Output Is Blank
+
+Camera video does not show up in UI.
+
+1. hit ctrl-alt-backspace to reset the UI.
+2. ensure the camera, switch and computer are powered on and connected. Their network ports should all be blinking wherever plugged in.
+3. ensure camera's connected. In the command line type:
+
+ping 1.1.1.1
+
+If it says the camera is "Unreachable", there's a networking issue (ie, not physically connected, bad cable, not powered on, etc.)
+
+To reset the EM service:
+systemctl restart em-rec.service
