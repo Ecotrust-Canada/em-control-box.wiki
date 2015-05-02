@@ -1,5 +1,7 @@
 # Control Box
 
+Before departing to install an EM system, test the box with sensors in your lab and pre-configure the em.conf (vessel configuration) file and home port file. Connect any cameras intended for the installation in the lab and configure them using a laptop computer as indicated below.
+
 See also [Installation Checklist](Installation Checklist)
 
 The control box runs a custom linux ["Karpix"](https://github.com/Ecotrust-Canada/em-karpix-env) after its packager.
