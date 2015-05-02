@@ -1,3 +1,21 @@
+# Things to Bring With You
+
+Bring extra sensors and an extra control box if travelling far.
+
+* Everything from the [Servicing Checklist](Servicing Checklist)
+* It is preferred the vessel powers the box using a 12V source, but if this isn’t readily available, you may need 110V AC/DC adapter.
+* EM hard drive key if applicable
+* Two hard drives with caddies
+* Keyboard
+* Monitor with vga and power cable
+* Linux boot drive
+* GPS aerial
+* Pressure sensor, with sensor cable
+* RFID scanner, with sensor cable
+* CCTV camera with BNC connection, coax cable, power cable
+
+# Things To Remember To Do.
+
 * Connect EM power (12V direct or AC adapter to 110V)
 * Identify and connect peripheral cables (GPS, PSI, cameras, RFID) as applicable
 * Install blank hard drive.
