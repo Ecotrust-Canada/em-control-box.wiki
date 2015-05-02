@@ -1,3 +1,5 @@
+Please note, despite GitHub formatting all commands are actually a single line entered into the terminal.
+
 Command        | Description           
  ------------- |:-------------:
 em –help | gives all commands.
