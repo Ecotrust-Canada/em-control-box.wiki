@@ -55,39 +55,3 @@ ip addr add <ip address>/24 dev eth0
 ip route add default via <gateway ip>/24
 ```
 
-
-# Troubleshooting
-
-## "Using OS Disk" error message
-
-If the OS drive is full, that means the system's been running with no data drive.
-
-When possible, it's best to avoid letting it get like that, because in some cases it might be hard to recover. Whenever the system reads "using OS disk" (or is red for any reason) it needs to be fixed because it can lead to further problems.
-
-Before cleaning up the OS drive, install a data drive and ensure it's recording there.
-
-The system has two data recording locations, /var/em/data is the version on the OS drive, and /mnt/data is the DATA drive.
-
-If you don't care about the data, you can delete data in the folder /var/em/data/ ie)
-```
-rm -rf /var/em/data/*
-```
-Be careful to enter the above command exactly, as deviations of it could cause issues. If you need to keep the data from the OS disk, just move everything to the data drive. ie)
-```
-mv /var/em/data/* /mnt/data/
-```
-
-## Camera Output Is Blank
-
-Camera video does not show up in UI.
-
-1. hit ctrl-alt-backspace to reset the UI.
-2. ensure the camera, switch and computer are powered on and connected. Their network ports should all be blinking wherever plugged in.
-3. ensure camera's connected. In the command line type:
-
-ping 1.1.1.1
-
-If it says the camera is "Unreachable", there's a networking issue (ie, not physically connected, bad cable, not powered on, etc.)
-
-To reset the EM service:
-systemctl restart em-rec.service
