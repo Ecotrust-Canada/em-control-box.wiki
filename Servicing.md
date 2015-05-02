@@ -6,7 +6,7 @@ From the user interface, and hit ctrl-alt-f1 to enter the administration prompt.
 At any time, hit ctrl-alt-f2 to go back to the user interface.
 
 ## The EM Command
-
+The "em" command is an administration interface, documented [here](EM Command)
 
 ## Inspecting disks
 To see if all the disks are there with "fdisk -l". Each disk is identified by a device ID, such as /dev/sda, /dev/sdb, or /dev/sdc
