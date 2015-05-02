@@ -3,7 +3,7 @@
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value. 
 
-## Data writing to OS drive. (V1XX)
+## Data writing to OS drive. (SW V1)
 Check to see if a hard drive is installed. If not then a new hard drive must be installed using the em format command (em format /dev/sdb/ disk number). If a drive is present turn off the box, fully remove the HDD and replace it then turn the box back on. Once the box has rebooted check the main user screen to ensure data is written to the removable drive.
 If removing and replacing the drive does not work then swap the HDD. If this does not work check the internal connections between the HDD caddy and motherboard. 
  
@@ -11,7 +11,7 @@ If removing and replacing the drive does not work then swap the HDD. If this doe
 Ensure VGA cable is fixed securely at back of control box and screen. If no change there is also a short VGA cable internally within the control box which should be checked.
 Test if it is the monitor at fault by either connecting a different monitor to the control box, or trying a different connection into the monitor.
 
-## Camera screen blue/frozen (V2XX)
+## Camera screen blue/frozen (SW V1)
 Ensure there is power to the Ethernet switch and lights can be seen next to all cables in/out of the switch. If all lights are present and correct use the keyboard command Ctrl-Alt-Del to refresh the user screen.  If lights are missing check the cable and connections into the cameras to ensure the cable isn’t broken or pinched and the camera is connected securely, a cable tester could be used if available.
 If all connections and cable are fine then try the command ping then the cameras IP address (eg ping 1.1.1.1) which will list what data is being received from the camera.
 If no data is being received try connecting a different camera to check if it is an internal camera error.  
@@ -37,7 +37,7 @@ Test the connections from the amp to the control box are plugged securely. Ensur
 View the horn to make sure it is not damaged. 
 
 
-## "Using OS Disk" error message (V2XX)
+## "Using OS Disk" error message (SW V1)
 
 If the OS drive is full, that means the system's been running with no data drive.
 
@@ -56,7 +56,7 @@ Be careful to enter the above command exactly, as deviations of it could cause i
 mv /var/em/data/* /mnt/data/
 ```
 
-## Camera Output Is Blank (V2XX)
+## Camera Output Is Blank (SW V1)
 
 Camera video does not show up in UI.
 
