@@ -3,7 +3,7 @@
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value. 
 
-## Data writing to OS drive. (SW V1)
+## Data writing to OS drive. (EM1)
 Check to see if a hard drive is installed. If not then a new hard drive must be installed using the em format command (em format /dev/sdb/ disk number). If a drive is present turn off the box, fully remove the HDD and replace it then turn the box back on. Once the box has rebooted check the main user screen to ensure data is written to the removable drive.
 If removing and replacing the drive does not work then swap the HDD. If this does not work check the internal connections between the HDD caddy and motherboard. 
  
@@ -56,7 +56,7 @@ Be careful to enter the above command exactly, as deviations of it could cause i
 mv /var/em/data/* /mnt/data/
 ```
 
-## Camera Output Is Blank (SW V1)
+## Camera Output Is Blank (V2XX)
 
 Camera video does not show up in UI.
 
