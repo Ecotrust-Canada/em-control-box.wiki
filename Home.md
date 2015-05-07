@@ -33,3 +33,5 @@ The Electronic Monitoring System is open sourced under the GPL, with code public
 [Developing](Developing) - more technical docs for those who work on the EM Control Box Software, and as a reference to technicians.
 
 [Assembling](Assembling) - information pertaining to the hardware on which the EM software is intended to run.
+
+[Dependencies](Dependencies) - Information about other Unix systems' libraries and languages.
