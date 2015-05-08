@@ -22,7 +22,7 @@ The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk con
 `/tmp/em-state.json` - a JSON api that can be read to get the system state from the filesystem any time. Used by the web interface (UI) as well.
 
 ## Hardware Schematics
-(TODO)
+https://tools.upverter.com/eda/#tool=schematic,designId=4366e16d02cdfda3
 
 ## How To Set Up A New Control Box after it's assembled.
 
