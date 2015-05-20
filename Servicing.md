@@ -8,8 +8,19 @@ At any time, hit ctrl-alt-f2 to go back to the user interface.
 ## The EM Command
 The "em" command is an administration interface, documented [here](EM Command)
 
+## Stopping software
+
+em stop
+
 ## Inspecting disks
 To see if all the disks are there with "fdisk -l". Each disk is identified by a device ID, such as /dev/sda, /dev/sdb, or /dev/sdc
+
+## Format a new disk
+identify your disk first
+
+```
+em format /dev/sda 100
+```
 
 ## How To Update A Control Box Software Image
 
