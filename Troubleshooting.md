@@ -1,4 +1,10 @@
 
+Local Networking
+
+To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
+
+https://github.com/Ecotrust-Canada/em-control-box/blob/maint/templates/network.template
+
 (TODO: insert screenshot here please)
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value. 
