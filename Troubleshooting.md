@@ -27,7 +27,9 @@ Ensure the connection into the control box is good and the wires are correctly i
 If possible test the voltage being produced by the sensor into the box using a multi-meter. Testing between the sensor cable to a ground should produce a reading of around 1v (between 0.8 -5v) if working correctly.
 Check over wire to see if any joins or kinks may have broken the connection.  
 
-(EM1) - In the terminal, typing 'sudo putty' will bring up a Putty window. Select serial, and ttyUSB0 and hit okay. Here you will see P### -newline- B### -newline- and so on. the number following P represents the voltage to pin A0 on the Arduino. The number compared to 1023 will be equal to the ratio of the voltage received to the Arduino voltage. For example, if the Arduino is the 5 volt version, an idle reading of P100 is healthy for a 5VD configuration, because the sensor is producing ~ 1 volt, which is then divided in two (.5V) inside the box by the voltage divider. The 5V Arduino will then read the .5 --> (.5 / 5) x 1023 ~ 100. If you are getting a low reading here but it is consistent, you can try lowering psi_vmin in the config file, but take note this may indicate a sensor change impending; the sensor seems to output lower voltage near the end of its life.
+(EM1) - In the terminal, typing `sudo putty` will bring up a Putty window. Select serial, and ttyUSB0 and hit okay. Here you will see P### -newline- B### -newline- and so on. the number following P represents the voltage to pin A0 on the Arduino. The number compared to 1023 will be equal to the ratio of the voltage received to the Arduino voltage. For example, if the Arduino is the 5 volt version, an idle reading of P100 is healthy for a 5VD configuration, because the sensor is producing ~ 1 volt, which is then divided in two (.5V) inside the box by the voltage divider. The 5V Arduino will then read the .5 --> (.5 / 5) x 1023 ~ 100. If you are getting a low reading here but it is consistent, you can try lowering psi_vmin in the config file, but take note this may indicate a sensor change impending; the sensor seems to output lower voltage near the end of its life.
+
+NOTE THAT WHEN WIRE TO A0 IS TAKEN OFF SOMETIMES VALUE READ FROM A1 "LEAKS" ON TO A0 
 
 NOTE IN USING THIS METHOD ONE NEEDS TO KNOW THE CONFIG i.e: 3V, 3VD, ...  etc
 
@@ -46,11 +48,18 @@ Try connecting a different GPS if possible to test before re-wiring or replacing
 Test with more than one chip to ensure the problem is with the scanner.
 Ensure the connection into the control box is good and the wires are correctly inserted into the connector plug.
 Check over wire to see if any joins or kinks may have broken the connection. If the scanner has been used for many years ensure it has not worn to the aerial or chip.  
+
+## RFID scanner not counting
+Sometimes the scanner looks as if it's not scanning but the scans are being registered in the system, and just not showing on the display. Scan a few chips and look for the green blinks inside the scanner if it is a translucent one. Either way, look inside `/mnt/data/RFID_DATA.CSV` and try to find your recent scans. If in fact they are there but not counting on the user display, know that this problem has been solved more than once by re-imaging the system. You can also open Putty with `sudo putty`, selecting ttys1 and scanning to see your scan pop up in that terminal as some characters.
  
 ## RFID scans show on screen but no noise.
 Ensure the amp has power, on most amps a red light should be visible. Adjust the volume control and other settings to max.
 Test the connections from the amp to the control box are plugged securely. Ensure the speaker wire is connected and shows no sign of corrosion.
 View the horn to make sure it is not damaged. 
+
+(EM 1) - Try to make the horn sound by going into Putty (See PSI section above) and again selecting serial device ttyUSB0. Type (it won't show) F500D1000E. 500 here could be anything from 500-6000 (frequency) and D can  be 500-10000 (milliseconds). E means execute the horn sound with these parameters. If you don't hear the sound, or see some weird format in Putty (see PSI section above for format), you might suspect an Arduino problem, and throwing in a new one of these is a fast check (It must be a programmed one for EM1). Another quick check is taking a new horn, and hooking it up to the amp directly. Try the instruction again. If it worked this time, you know it is either just the horn, the horn cable, or both. If, however, the horn sounded not through the amp, you can try to carefully put the horn wires into the horn port on the box. Again try to sound it in putty. If you get a sound here, but not directly from the amp, you can suspect the amp as a source of the problem. When you try a new amp, actually just try hooking it up to the existing horn and box. The amp is the last piece to suspect but if it is the only piece with a problem this may be the fastest way to fix the horn problem. 
+
+An extra note on horns - When a horn problem exists solely in conjunction with a psi problem, the Arduino should be the first thing to come into suspect. 
 
 
 ## "Using OS Disk" error message (EM1)
