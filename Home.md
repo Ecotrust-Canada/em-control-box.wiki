@@ -6,9 +6,9 @@ These pages contain the documentation for our Electronic monitoring system.
 
 Some instructions in this wiki only apply to specific versions of the hardware or software, and such cases will be noted. Currently two hardware (Control Box) version numbers are deployed, noted as (V1XX) which uses analog cameras and (V2XX) which uses digital cameras. Two major versions of the software exist noted as (EM1) based on debian xfce and (EM2) based on [karpix](https://github.com/Ecotrust-Canada/em-karpix-env) (linux from scratch).
 
-## This Wiki Is For Technicians
+## For Technicians
 
-The technician Wiki pages are designed to provide support to the Ecotrust Technician during EM Box Installation and service. Sensor troubleshooting and the linux commands needed to maintain a system which collects data effectivly are covered in this wiki. You will also find wiring diagrams related to the system and sensors included within this guide.
+The technician portion of these Wiki pages are designed to provide support to the Ecotrust Technician during EM Box Installation and service. Sensor troubleshooting and the linux commands needed to maintain a system which collects data effectivly are covered in this wiki. You will also find wiring diagrams related to the system and sensors included within this guide.
 
 The EM system consists of a control box and several peripherals. This document will list a set of tools recommended for use in an EM installation kit. It describes the connectivity required for a functioning EM system, and suggests a workflow for troubleshooting issues encountered during installation.
 
