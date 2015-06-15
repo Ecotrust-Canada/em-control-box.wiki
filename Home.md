@@ -28,7 +28,7 @@ Good Luck. Have fun!
 
 ## For Developers
 
-The Electronic Monitoring System is open sourced under the GPL, with code publicly available in this GitHub repository. Check out the project homepage for basic information on building the software.
+The Electronic Monitoring System is open sourced under the GPL, with code publicly available in this GitHub repository. Check out the project [homepage](https://github.com/Ecotrust-Canada/em-control-box) for basic information on building the software.
 
 [Developing](Developing) - more technical docs for those who work on the EM Control Box Software, and as a reference to technicians.
 
