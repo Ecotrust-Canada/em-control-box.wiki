@@ -41,15 +41,18 @@ P###:B###:P###:B###...
 The Arduino is flashed with the code for EM2. If you're on an EM1 box, you'll need to have spare Arduinos with the correct program. If you're on an EM2 box and have the first format (newlines) you can access the Arduino code through /opt/em/arduino/rec-adc.pde, adjust the printing commands slightly, and flash the arduino with `em flashard`
 
 
-NOTE THAT WHEN WIRE TO A0 IS TAKEN OFF SOMETIMES VALUE READ FROM A1 "LEAKS" ON TO A0 
+Note that when wire to A0 is taken off sometimes value read from A1 "leaks" on to A0 (pin has floating voltage).
 
-NOTE IN USING THIS METHOD ONE NEEDS TO KNOW THE CONFIG i.e: 3V, 3VD, ...  etc
+Note that in using this method one needs to know the config i.e: 3V, 3VD, ...  etc
 
 A low putty reading (or equivalently, voltmeter reading inside the box) with a known good sensor attached indicates wiring problems. if you have a sensor attached to an end that you can quickly pop on you should see this putty reading go back up to a healthy value. If not, this indicates a problem between the box terminals and the Arduino itself.
 
 If a known good sensor produces a good signal but the current one is producing a low/unreliable signal you need to either change the line or the pressure sensor or both. The current strategy has been to make the box end on a long wire, and while the sensor end of the cable is still skinny and unattached to anything, wire it through the cabin as you would on an install. Cut the existing sensor cable (POWER OFF) and try the old sensor with the new cable; if it indeed was the sensor, the price of the cable is negligible compared to the cord, and it will be good to have a new cord anyways. you can solder or twist the wires together, noting whether the previous technician has used the convention that black is ground, or the uninsulated "plain" is ground, and see if that betters your connection. Still nothing? --> New sensor. In this case replace the sensor but make sure to put all of the shrink wraps you will ever use in this job on the unsoldered wires first.
 
 By the way, you can check if 2/3 of the cable to the sensor is good after you've cut. if you go back and turn the power on to the sensor, you can measure near the sensor if the cable was at least delivering power.
+
+(EM2) - Some differences are that instead of putty we can access this data through `cat < /dev/ttyUSB0`.
+        Also, pins should not float at weird voltages in EM2 when not hooked up as we set pins A0, A1, A2 to LOW. 
 
 ## GPS user interface red or saying no GPS data.
 Ensure the connection into the control box is good and the wires are correctly inserted into the connector plug.
