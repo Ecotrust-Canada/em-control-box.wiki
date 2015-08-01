@@ -54,6 +54,9 @@ By the way, you can check if 2/3 of the cable to the sensor is good after you've
 (EM2) - Some differences are that instead of putty we can access this data through `cat < /dev/ttyUSB0`.
         Also, pins should not float at weird voltages in EM2 when not hooked up as we set pins A0, A1, A2 to LOW. 
 
+## PSI "OverVoltage" Problem
+Sometimes a box may contain a 3.3V arduino that has the pressure sensor wired directly into one of its analog pins. This is characterized by the voltage reading reaching a certain threshold and then dropping down to 0 (presumably as voltage exceeds the pin's limit. Then, as the voltage comes down into the acceptable range the voltage reading will jump back up to a legitimate/high value and then track back down with the falling pressure. This results in double peaks. You may need to add a voltage divider or replace the arduino with a 5V version. Important: you must use a corresponding 5V FTDI chip as well, or the problem won't go away.
+
 ## GPS user interface red or saying no GPS data.
 Ensure the connection into the control box is good and the wires are correctly inserted into the connector plug.
 Check the GPS unit for damage and judge if it has a good view of the sky.
