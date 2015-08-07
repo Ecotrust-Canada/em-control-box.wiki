@@ -21,5 +21,8 @@ To test, you'll need a control box plugged into your "test bed". The system shou
 2. Choose the latest production image in the Grub menu. To select an item in the Grub menu, tap the up-arrow key during boot. The production image looks like em-3.3.100, with higher numbers corresponding to later releases.
 3. The system should come online. Plug in all sensors/peripherals, including RFID, GPS, PSI, NETWORK and HORN. Attach a data disk to the system.
 4. All sensor indicators on the screen should indicate green (not red).
+5. If your box needs to support RFID, scan an RFID tag - you should be presented with a "beep" sound, and the RFID section of the screen should turn green. Note - to see the RFID indicator, you must change the "area" setting in the configuration file (/etc/em.conf) to "A".
+6. To test digital cameras, attach a POE switch with 4 cameras with IP addresses 1.1.1.1, 1.1.1.2, 1.1.1.3, 1.1.1.4 . The em.conf settings should be area=GM and cams=4.
+7. To test analog cameras, attach one analog camera port to a powered analog camera, and set em.conf with area=A and cams=0.
 
 
