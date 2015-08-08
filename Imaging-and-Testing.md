@@ -13,6 +13,13 @@ dd if=/dev/sda of=/dev/sdb count=30000 bs=1M
 ```
 9. Turn the system off and remove all disks except the MSATA disk, when the above command completes.
 
+### Configuring
+1. Boot up the system
+2. flash the arduino
+```
+em flashard 5.5V
+```
+3. in em.conf, set the arduino type to "5VPM"
 
 ### Testing
 To test, you'll need a control box plugged into your "test bed". The system should be plugged into a keyboard and monitor, and have a full set of sensors available.
