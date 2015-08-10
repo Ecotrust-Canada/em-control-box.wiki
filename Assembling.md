@@ -12,8 +12,17 @@ The software is tested on an x86 platform with serial ports, and an arduino conn
 
 Enclosure Preparation: custom enclosures are fitted with female Neutrik connector ports for power, GPS, horn, cam power, RFID, and PSI as well as VGA, Ethernet and two USB ports. The motherboard mounting plate is secured using four rubber grommets to reduce vibration. Other exterior components include power button, "power" and "on" LEDs and rubber feet.
 
-Internal Assembly: Main power/ground in is wired to PSU along with with internally mounted 12V battery.(Note: power in runs through 5KP12A diode). Regulated power out of PSU is connected to motherboard power in and, via relay, to terminal blocks which supply exterior sensors with power. The relay switches off power to external sensors when the hard drive power is off to prevent battery drainage. Arduino is soldered to FTDI chip (USB to serial device) and connected via sub assembly to custom resistor PCB. Ram and SSD (mini SATA) are installed on motherboard as well as RFID and PSI signal lines (connected to serial ports via sub assembly.) External ports are connected to motherboard ports using shorty USB, CAT5, and VGA cables. Main storage drive is removable/exchangeable using ICY dock device tray.
+Internal Assembly: Main power/ground in is wired to PSU along with with internally mounted 12V battery.(Note: power in runs through 5KP12A diode). Regulated power out of PSU is connected to motherboard power in and, via relay, to terminal blocks which supply exterior sensors with power. 
 
+The relay switches off power to external sensors when the hard drive power is off to prevent battery drainage. Grove cable for the realy is cut at one end. Ground is spiced to ground, power is spiced to hard drive power cable and yellow signal is attached to motherboard power button port (White cable is not used.) 
+
+Arduino is soldered to FTDI chip (USB to serial device) and connected via sub assembly to custom resistor PCB. 
+
+Ram and SSD (mini SATA) are installed on motherboard as well as RFID and PSI signal lines (connected to serial ports via sub assembly.) External ports are connected to motherboard ports using shorty USB, CAT5, and VGA cables. 
+
+Main storage drive is removable/exchangeable using ICY dock device tray.
+
+Assembly notes: Motherboard fits only if installed before PSU; depending on motherboard configuration SATA cable may need to be plugged in before mounting main hard drive; due to space restriction sensor power + ground cables must run to respective terminal blocks (WAGO 5 ports) located in front corner next to power in and PSU.  
 
 # Flashing the Software to Control Boxes
 
