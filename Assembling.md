@@ -10,19 +10,21 @@ The software is tested on an x86 platform with serial ports, and an arduino conn
 
 # Physical Assembly
 
-Enclosure Preparation: custom enclosures are fitted with female Neutrik connector ports for power, GPS, horn, cam power, RFID, and PSI as well as VGA, Ethernet and two USB ports. The motherboard mounting plate is secured using four rubber grommets to reduce vibration. Other exterior components include power button, "power" and "on" LEDs and rubber feet.
+Enclosure Preparation: custom enclosures are fitted with female Neutrik connector ports (with gaskets) for power, GPS, horn, cam power, RFID, and PSI as well as VGA, Ethernet and two USB ports. The motherboard mounting plate is secured using four rubber grommets to reduce vibration. Other exterior components include power button, "power" and "on" LEDs, and rubber feet.
 
-Internal Assembly: Main power/ground in is wired to PSU along with with internally mounted 12V battery.(Note: power in runs through 5KP12A diode). Regulated power out of PSU is connected to motherboard power in and, via relay, to terminal blocks which supply exterior sensors with power. 
+Internal Assembly: Main power/ground in is wired to PSU along with internally mounted 12v battery.(Note: power in runs through 5KP12A diode). Now regulated, power out of PSU is connected to motherboard power in and, via relay, to terminal blocks which supply exterior sensors with power. 
 
-The relay switches off power to external sensors when the hard drive power is off to prevent battery drainage. Grove cable for the realy is cut at one end. Ground is spiced to ground, power is spiced to hard drive power cable and yellow signal is attached to motherboard power button port (White cable is not used.) 
+The relay switches off power to external sensors when the hard drive power is off to prevent battery drainage. Grove cable for the relay is cut at one end. Ground is spiced to ground, power is spiced to hard drive power cable and yellow signal is attached to motherboard power button port (White cable is not used.) 
 
-Arduino is soldered to FTDI chip (USB to serial device) and connected via sub assembly to custom resistor PCB. 
+5v arduino is soldered to FTDI chip (USB to serial device) and connected via sub assembly to custom resistor PCB. 
 
-Ram and SSD (mini SATA) are installed on motherboard as well as RFID and PSI signal lines (connected to serial ports via sub assembly.) External ports are connected to motherboard ports using shorty USB, CAT5, and VGA cables. 
+Ram and SSD (mini SATA) are installed on motherboard and RFID and PSI signal lines are connected to serial ports via sub assembly. External ports are connected to motherboard ports using shorty USB, CAT5, and VGA cables. 
 
 Main storage drive is removable/exchangeable using ICY dock device tray.
 
-Assembly notes: Motherboard fits only if installed before PSU; depending on motherboard configuration SATA cable may need to be plugged in before mounting main hard drive; due to space restriction sensor power + ground cables must run to respective terminal blocks (WAGO 5 ports) located in front corner next to power in and PSU.  
+Assembly notes: Motherboard fits only if installed before PSU; depending on motherboard configuration SATA cable may need to be plugged in before mounting main hard drive; sensor power + ground wires run to respective terminal blocks (WAGO 5 ports) which must be located in front corner next to power in and PSU due to space restriction; arduino assembly, PCB, and relay unit are secured atop the ICY dock hard drive tray but must not contact tray directly as they will short out the box. Use nonconducting foam tape (sometimes two layers) or similar material to ensure insulation. 
+
+ 
 
 # Flashing the Software to Control Boxes
 
@@ -32,4 +34,3 @@ Assembly notes: Motherboard fits only if installed before PSU; depending on moth
 2. fishery type (A,GM)
 
 # Testing
-
