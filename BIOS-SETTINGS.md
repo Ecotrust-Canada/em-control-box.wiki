@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/wiki/Ecotrust-Canada/em-control-box/biossettings/IMG_20150806_173426.jpg)
+![](https://github.com/wiki/Ecotrust-Canada/em-control-box/biossettings/IMG_20150806_173426.jpg)
