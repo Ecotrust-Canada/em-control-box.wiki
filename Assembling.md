@@ -10,7 +10,7 @@ The software is tested on an x86 platform with serial ports, and an arduino conn
 
 # Physical Assembly
 
-Enclosure Preparation: custom enclosures are fitted with female Neutrik connector ports (with gaskets) for power, GPS, horn, cam power, RFID, and PSI as well as VGA, Ethernet and two USB ports. The motherboard mounting plate is secured using four rubber grommets to reduce vibration. Other exterior components include power button, "power" and "on" LEDs, and rubber feet.
+Enclosure Preparation: custom enclosures are fitted with female Neutrik connector ports (with gaskets) for power, GPS, horn, cam power, RFID, and PSI as well as VGA, Ethernet and two USB ports. Bottom row of Neutrik ports can be installed upside down for easier removal of male connectors. The motherboard mounting plate is secured using four rubber grommets to reduce vibration. Other exterior components include power button, "power" and "on" LEDs, and rubber feet.
 
 Internal Assembly: Main power/ground in is wired to PSU along with internally mounted 12v battery.(Note: power in runs through 5KP12A diode). Now regulated, power out of PSU is connected to motherboard power in and, via relay, to terminal blocks which supply exterior sensors with power. 
 
