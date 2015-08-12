@@ -18,7 +18,7 @@ The relay switches off power to external sensors when the hard drive power is of
 
 5v arduino is soldered to FTDI chip (USB to serial device) and connected via sub assembly to custom resistor PCB. 
 
-Ram and SSD (mini SATA) are installed on motherboard and RFID and PSI signal lines are connected to serial ports via sub assembly. External ports are connected to motherboard ports using shorty USB, CAT5, and VGA cables. 
+Ram and SSD (mini SATA) are installed on motherboard and RFID and GPS signal lines are connected to serial ports via sub assembly. External ports are connected to motherboard ports using shorty USB, CAT5, and VGA cables. 
 
 Main storage drive is removable/exchangeable using ICY dock device tray.
 
