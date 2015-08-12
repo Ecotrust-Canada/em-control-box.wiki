@@ -9,7 +9,7 @@
 7. Run `fdisk -l` to see a list of disks. You'll see output telling you which disk is which. The disk with 3 partitions is your existing OS disk. The 30GB disk with no partitions is your new OS disk. The other disk is your linux disk. Each disk will have a label, like sda, sdb, etc.
 8. Flash the image from your existing OS disk to your new OS disk, using the labels seen above. In the following example sda is the existing OS disk, and *sdb* is the new OS disk.
 ```
-dd if=/dev/sda of=/dev/sdb count=30000 bs=1M
+sudo dd if=/dev/sda of=/dev/sdb count=30000 bs=1M
 ```
 9. Turn the system off and remove all disks except the MSATA disk, when the above command completes.
 
