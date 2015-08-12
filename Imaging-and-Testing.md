@@ -5,7 +5,7 @@
 3. Insert a disk (ie, data disk) with the EM software installed already (OS disk), or an EM software image file. An installed disk has 3 partitions (See here). An image file should be a ~3GB file with a name something like em-dev-3.3.100.tar.bz2
 4. Boot the system by pushing the power button.
 5. Select the linux disk inserted in step 3 (F10 or F11 key during startup lets you choose a disk) to boot from.
-6. Your system will boot into linux. Open a terminal program. In Ubuntu, just search the word "terminal" in the start bar.
+6. Your system will boot into linux. Open a terminal program. In Ubuntu, just search the word "terminal" in the start bar. Type 'sudo su' for super user.
 7. Run `fdisk -l` to see a list of disks. You'll see output telling you which disk is which. The disk with 3 partitions is your existing OS disk. The 30GB disk with no partitions is your new OS disk. The other disk is your linux disk. Each disk will have a label, like sda, sdb, etc.
 8. Flash the image from your existing OS disk to your new OS disk, using the labels seen above. In the following example sda is the existing OS disk, and *sdb* is the new OS disk.
 ```
