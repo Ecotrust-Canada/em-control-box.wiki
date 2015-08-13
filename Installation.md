@@ -62,3 +62,20 @@ GPS GND, etc (Black, Purple, Orange, Orange/white striped) - Control box GND (Bl
 # RFID
 
 The RFID reader should be mounted to a solid surface in a sheltered spot under the railing. The wire should face the bow of the vessel not the top of the rail to prevent water entry into the reader. The reader is in-cased in epoxy resin and has a good seal, however the wire can expand and contract from temperature and wear and tear leading to an eventual breach. Wire from the reader which is run into the wheelhouse must be secured under the railing for protection. Again zip ties and tape work well. Protective hose is a good option for extra damage control at the reader that is exposed to the most traffic in the work area (under the checker ).
+
+# HOME PORT FILE
+
+To use a custom home port file, first you need to build a KML file of the port area. This can be done with standard GIS tools. Once you have a KML polygon of the home port, transfer it to the control box via USB or a data drive. Copy the home port file to the /var/em/ directory on the box. ie, with a usb drive:
+
+```
+em mountusb
+cp /tmp/usb/my-home-port.kml /var/em
+```
+
+Now, set the home port file at the bottom of em.conf
+```
+HOME_PORT_DATA=/opt/em/public/westport.kml
+```
+
+
+Restart the system. You should see a home port indicator in the UI.
