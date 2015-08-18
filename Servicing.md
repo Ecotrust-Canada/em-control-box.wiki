@@ -74,4 +74,5 @@ timedatectl list-timezones
 To set the timezone:
 ```
 timedatectl set-timezone Zone/SubZone
+timedatectl set-timezone America/New_York
 ```
