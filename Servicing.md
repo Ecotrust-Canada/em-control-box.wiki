@@ -67,10 +67,17 @@ ip route add default via <gateway ip>/24
 ```
 
 ## Setting the timezone
+
+To view the current timezone:
+```
+date
+```
+
 To list available zones:
 ```
 timedatectl list-timezones
 ```
+
 To set the timezone:
 ```
 timedatectl set-timezone Zone/SubZone
