@@ -66,3 +66,12 @@ ip addr add <ip address>/24 dev eth0
 ip route add default via <gateway ip>/24
 ```
 
+## Setting the timezone
+To list available zones:
+```
+timedatectl list-timezones
+```
+To set the timezone:
+```
+timedatectl set-timezone Zone/SubZone
+```
