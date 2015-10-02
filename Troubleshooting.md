@@ -113,3 +113,14 @@ If it says the camera is "Unreachable", there's a networking issue (ie, not phys
 
 To reset the EM service:
 systemctl restart em-rec.service
+
+## Missing Video Archives
+If there are intermittent cases of one or more cameras missing in your online video which has freshly been uploaded, Here are steps to investigate, in order:
+
+1) Was the data interrupted while uploading, or didn't finish? Check the boat drive if you still have it. To catch this, we'd need to check as soon as the data's initially checked.
+
+2) On the vessel, ensure 4 video files (one for each camera) is recording on the box when you're there.
+
+3) One cause if #2 is negative is that you have a duplicate camera IP address. It could happen if a camera was replaced recently for instance.
+
+If there's still an issue after these steps, let's work on this on our weekly tech call.
