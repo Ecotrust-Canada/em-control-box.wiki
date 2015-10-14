@@ -14,6 +14,19 @@ Bring extra sensors and an extra control box if travelling far.
 * RFID scanner, with sensor cable
 * For V2XX systems, Ethernet cable, digital cameras, ethernet cable, rj45 connectors, Camswitch (Poe switch)
 * For V1XX systems, CCTV camera with BNC connection, coax cable, power cable
+TOOLS/PARTS
+* Soldering Iron and Solder
+* Power Drill with Screwdriver bits
+* Jeweller's Screwdrivers
+* Red (Molux) Crimping tool
+* Blue .1 Inch Crimping tool
+* Heat Gun and heat wrap
+* Adjustable wrenches
+* Needle-nose Pliers
+* Snub-nose Pliers
+* Scissors
+* Wire
+* RFID Chips (300 per boat)
 
 # When Installing An EM System, Remember To:
 
