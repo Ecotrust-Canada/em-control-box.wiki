@@ -24,8 +24,12 @@ The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk con
 ## Hardware Schematics
 
 <a href="https://tools.upverter.com/eda/#tool=schematic,designId=4366e16d02cdfda3">Internal Schematic</a>
+
 <a href="https://tools.upverter.com/eda/#tool=schematic,designId=e22c9fd7552a961d">Amplifier</a>
+
 <a href="https://upverter.com/countable/c0d466925d7fcef8/Ecotrust-Control-Box-Resistor-Board/">Amplifier Board</a>
+
+
 ## How To Set Up A New Control Box after it's assembled.
 
 * Flash the BIOS.
