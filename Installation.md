@@ -45,7 +45,9 @@ Physically, the pressure sensor uses 3 conductors, which are 12V (red), data (gr
 In /etc/em.conf (control box config), set the pressure sensor minimum voltage such that when the hydraulics are idle, the user interface for the PSI is green, indicating a low pressure, just above zero. This usually means setting psi_vmin = 0.9V
 
 Part number: MSP-300-2K5-P-4-N-1
-Thread size: 18 NPT (national pipe thread), 1/4 inch ID.
+
+Thread size: 18 NPT (national pipe thread), 1/4 inch ID. Vessel operators may know this type of fitting as simply "pipe, size 18".
+
 [data sheet](http://www.mouser.com/ProductDetail/Measurement-Specialties-Inc/MSP-300-2K5-P-4-N-1/?qs=Pz4gaf3%252b8zwHVhQgyhiCpw%3D%3D)
 
 # GPS
