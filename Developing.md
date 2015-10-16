@@ -27,8 +27,11 @@ The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk con
 
 <a href="https://tools.upverter.com/eda/#tool=schematic,designId=e22c9fd7552a961d">Amplifier</a>
 
-<a href="https://upverter.com/countable/c0d466925d7fcef8/Ecotrust-Control-Box-Resistor-Board/">Amplifier Board</a>
+<a href="https://upverter.com/countable/c0d466925d7fcef8/Ecotrust-Control-Box-Resistor-Board/">Resistor Board</a>
 
+## 3rd Party Sensors - Datasheets
+
+Our system uses the ACTI API to configure some settings on digital cameras - <a href="http://www.visility.com/media/2959/acti_camera_url_commands_20120327_002.pdf">ACTI Camera API Guide</a>
 
 ## How To Set Up A New Control Box after it's assembled.
 
