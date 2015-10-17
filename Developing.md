@@ -1,4 +1,16 @@
 
+# General
+
+## Debugging
+
+Add 
+
+```
+#define DEBUG 1
+```
+
+to output.h to enable debugging. This will cause all calls to D() in the source code to produce visible output.
+
 # Disk Layout
 
 The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk contains at least 2 partitions, labelled BOOT and VAR. Boxes with a development environment installed also have a DEV partition. The purpose of these is as follows:
