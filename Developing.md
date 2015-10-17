@@ -11,7 +11,11 @@ Add
 
 to output.h to enable debugging. This will cause all calls to D() in the source code to produce visible output.
 
-# Disk Layout
+# Operating System
+
+The EM software is tested for use with <a href="https://github.com/Ecotrust-Canada/em-karpix-env">Karpix OS</a>.
+
+## Disk Layout
 
 The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk contains at least 2 partitions, labelled BOOT and VAR. Boxes with a development environment installed also have a DEV partition. The purpose of these is as follows:
 * BOOT is not mounted in a running system. It's used by the bootloader to launch either the development or production EM operating system. It contains a bootloader config at "/grub/grub.conf" and any number of software images, such as /em-X.Y.Z which contain the entire production EM system.
@@ -32,6 +36,8 @@ The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk con
 `/etc/em.conf` - the EM system config file. links to /var/em/em.conf in order to be writable.
 `/etc/systemd/system` - startup scripts, which defined dependencies and processes on boot
 `/tmp/em-state.json` - a JSON api that can be read to get the system state from the filesystem any time. Used by the web interface (UI) as well.
+
+# Hardware
 
 ## Hardware Schematics
 
