@@ -51,11 +51,3 @@ The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk con
 
 Our system uses the ACTI API to configure some settings on digital cameras - <a href="http://www.visility.com/media/2959/acti_camera_url_commands_20120327_002.pdf">ACTI Camera API Guide</a>
 
-## How To Set Up A New Control Box after it's assembled.
-
-* Flash the BIOS.
-* Apply BIOS settings.
-* Image the disk.
-* Test with external sensors and peripherals, and a data disk.
-* Set the Screen Resolution.
-* Apply configuration settings if needed (include in the image ideally)
