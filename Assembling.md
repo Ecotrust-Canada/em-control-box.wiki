@@ -24,13 +24,16 @@ Main storage drive is removable/exchangeable using ICY dock device tray.
 
 Assembly notes: Motherboard fits only if installed before PSU; depending on motherboard configuration SATA cable may need to be plugged in before mounting main hard drive; sensor power + ground wires run to respective terminal blocks (WAGO 5 ports) which must be located in front corner next to power in and PSU due to space restriction; arduino assembly, PCB, and relay unit are secured atop the ICY dock hard drive tray but must not contact tray directly as they will short out the box. Use nonconducting foam tape (sometimes two layers) or similar material to ensure insulation. 
 
- 
+## How To Set Up A New Control Box after it's assembled.
 
-# Flashing the Software to Control Boxes
+* Flash (update) the BIOS.
+* Apply BIOS settings.
+* Image the disk.
+* Test with external sensors and peripherals, and a data disk.
+* Flash the Arduino.
+```
+em flashard
+```
+* Set the Screen Resolution.
+* Apply configuration settings if needed (include in the image ideally)
 
-# Configuring
-
-1. arduino type
-2. fishery type (A,GM)
-
-# Testing
