@@ -57,11 +57,17 @@ By the way, you can check if 2/3 of the cable to the sensor is good after you've
 ## PSI "OverVoltage" Problem
 Sometimes a box may contain a 3.3V arduino that has the pressure sensor wired directly into one of its analog pins. This is characterized by the voltage reading reaching a certain threshold and then dropping down to 0 (presumably as voltage exceeds the pin's limit. Then, as the voltage comes down into the acceptable range the voltage reading will jump back up to a legitimate/high value and then track back down with the falling pressure. This results in double peaks. You may need to add a voltage divider or replace the arduino with a 5V version. Important: you must use a corresponding 5V FTDI chip as well, or the problem won't go away.
 
-## GPS user interface red or saying no GPS data.
-Ensure the connection into the control box is good and the wires are correctly inserted into the connector plug.
-Check the GPS unit for damage and judge if it has a good view of the sky.
-Try connecting a different GPS if possible to test before re-wiring or replacing the unit.
- 
+## GPS user interface red, saying "NO DATA".
+1) Check the wires are correctly inserted into the connector plug.
+2) Ensure the connection to the GPS (cable) is full secured at both ends. It may have come loose on the GPS end if the locking sleeve wasn't fully engaged.
+3) Try connecting a different GPS if possible to test before re-wiring or replacing the unit.
+
+## GPS user interface is red, saying "NO GPS FIX"
+1) Record the message in the red GPS sensor area on the screen. ie, does it say "NO GPS FIX" or "NO DATA" ?
+2) Ensure the connection to the GPS (cable) is fully secured at both ends. It may have come loose on the GPS end if the locking sleeve wasn't fully engaged.
+3) Restart the system.
+4) If none of these succeed, remove the gps mounting bracket, and put the GPS in plain view of the sky via a window for testing. Does this fix it? If so, or if it was just periodically cutting out at sea, it needs a new mounting location with no steel or other dense material blocking the line to the sky. This may be a downside of mounting the GPS units inside the wheelhouse and on some vessels we may find the need to move the aerial.
+
 ## RFID Scanner not scanning
 Test with more than one chip to ensure the problem is with the scanner.
 Ensure the connection into the control box is good and the wires are correctly inserted into the connector plug.
