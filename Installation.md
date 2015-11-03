@@ -4,7 +4,7 @@ Before departing to install an EM system, test the box with sensors in your lab 
 
 See also [Installation Checklist](Installation Checklist)
 
-The control box runs a custom linux ["Karpix"](https://github.com/Ecotrust-Canada/em-karpix-env) after its packager.
+The control box runs a custom linux environment, ["Karpix"](https://github.com/Ecotrust-Canada/em-karpix-env), after its creator. 
 
 Mount the control box in a dry place with some air flow (not packed in insulation), which is relative free of vibrations.
 
