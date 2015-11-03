@@ -12,9 +12,17 @@ When installing a control box, Make sure to consult with the vessel owner and ar
 
 All sensors should be labeled with a permanent marker and white electrical tape. The EM box AC Adapter (on applicable models) should be taped at the plug on the brick as they fall out. Extra wires should be coiled up and taped, then hung somewhere safe and out of the way. Zip ties and wire cable holds are great to keep wires in place and looking nice. Any monitor and USB extenders should be taped or tied, to prevent disconnection at sea.
 
+## Molex Connectors
+
+The connector family is Molex MX150L (it includes some other similar connector). The exact series is 19418. PDF docs here: http://www.mouser.com/pdfdocs/MolexMX150SealedConnectorSystem.pdf
+
+(TODO: add crimp instruction summary)
+
 ## Configure the control box
 
 Boot the box, and hit ctrl-alt-f1 to enter the config interface.
+
+(TODO: add config summary)
 
 # Cameras
 
