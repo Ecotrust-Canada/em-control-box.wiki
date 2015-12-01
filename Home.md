@@ -10,16 +10,16 @@ Some instructions in this wiki only apply to specific versions of the hardware o
 
 Temperature ranges:
 
-·  What is the power draw of the EM system with the maximum number of digital cameras (4?), sensors, and control box?
+ * What is the power draw of the EM system with the maximum number of digital cameras (4?), sensors, and control box?
 The maximum draw I've measured with infrared (night vision) disabled is  2.5A at 12V. Cameras use about 300 mA, and the box uses under 1A. Other sensors are pretty negligible (tens of milliamps). I havn't tested with infrared turned on, but it could be significantly higher.
-·  Do the cameras used by EC have an IP rating that indicates the camera's resistance to water? Or have they been modified to make them more water resistant or waterproof in any way?
+ * Do the cameras used by EC have an IP rating that indicates the camera's resistance to water? Or have they been modified to make them more water resistant or waterproof in any way?
 They are IP67 rated
-·  What is the recommended temperature range for the EM equipment (control box, cameras, sensors, etc.)? Are there different ranges for each category of gear?
+ * What is the recommended temperature range for the EM equipment (control box, cameras, sensors, etc.)? Are there different ranges for each category of gear?
 PSI Sensors : -20 C to 85 C
 RFID scanner: -30 C to 50 C
 Cameras : -20 C to 50 C
 Control Box: 4 C to 40 C preferred to avoid condensation.
-·  Are there some EC control boxes which are able to accommodate digital cameras only while others can accommodate both digital and analog cameras? The EM boxes are able to run different types of cameras based on the software version that they run on.
+ * Are there some EC control boxes which are able to accommodate digital cameras only while others can accommodate both digital and analog cameras? The EM boxes are able to run different types of cameras based on the software version that they run on.
 Some boxes do not have CCTV plugs (V2XX series). The original V1XX series has both.
 
 ## For Technicians
