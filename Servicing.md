@@ -83,3 +83,11 @@ To set the timezone:
 timedatectl set-timezone Zone/SubZone
 timedatectl set-timezone America/New_York
 ```
+
+## Replacing an Amplifier
+
+To replace an Amp, you'll need to unplug the box and splice the new one in by following the wire colors. There should be:
+
+Red - goes to the power terminal (all the yellow wires go there normally). Be careful when opening the power terminal since other wires can come out.
+Blue #1 (with resistor) - the wire which leads into the resistor on the Amp goes to the Arduino output. Splice this into the Wago on the resistor, or add a .1 '' female pin in order to attach to the Arduino.
+Blue #2 (no resistor) - the wire which leads directly into the board, and is blue, goes to the horn output (connector on the side of the box). Splice this one with a Wago probably.
