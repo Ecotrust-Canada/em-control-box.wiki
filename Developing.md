@@ -49,5 +49,7 @@ The control box has 2 disks, an OS disk, and optional DATA disk. The OS disk con
 
 ## 3rd Party Sensors - Datasheets
 
+### Video Camera API
+
 Our system uses the ACTI API to configure some settings on digital cameras - <a href="http://www.visility.com/media/2959/acti_camera_url_commands_20120327_002.pdf">ACTI Camera API Guide</a>
 
