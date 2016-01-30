@@ -106,7 +106,7 @@ rm -rf /var/em/data/*
 ```
 Be careful to enter the above command exactly, as deviations of it could cause issues. If you need to keep the data from the OS disk, just move everything to the data drive. ie)
 ```
-mv /var/em/data/* /mnt/data/
+rsync -av /var/em/data/ /mnt/data
 ```
 
 ## Camera Output Is Blank (V2XX)
