@@ -9,6 +9,25 @@ https://github.com/Ecotrust-Canada/em-control-box/blob/maint/templates/network.t
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value. 
 
+## Viewing raw sensor output
+
+One EM2 and up, use the screen command.
+
+For the GPS
+```
+screen /dev/ttyS0
+```
+
+For the RFID
+```
+screen /dev/ttyS1
+```
+
+For the Arduino
+```
+screen /dev/ttyUSB0
+```
+
 ## Data writing to OS drive. (EM1)
 Check to see if a hard drive is installed. If not then a new hard drive must be installed using the em format command (em format /dev/sdb/ disk number). You can check to see if a drive is present by using the command `sudo fdisk -l`. The data disk is 500GB and, without problems, will be called /dev/sdb1. If a drive is present turn off the box, fully remove the HDD and replace it then turn the box back on. Once the box has rebooted check the main user screen to ensure data is written to the removable drive.
 Make sure, using `sudo mount` after reboot, that /dev/sdb1 is mounted on /mnt/data, and try to mount it there if not. If it mounts, and this problem is fixable manually but the box won't do it on reboot, you could try re-imaging the box as this is a configuration issue.
