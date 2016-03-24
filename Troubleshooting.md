@@ -109,7 +109,7 @@ View the horn to make sure it is not damaged.
 An extra note on horns - When a horn problem exists solely in conjunction with a psi problem, the Arduino should be the first thing to come into suspect. 
 
 
-## "Using OS Disk" error message (EM1)
+## "Using OS Disk" error message
 
 If the OS drive is full, that means the system's been running with no data drive.
 
