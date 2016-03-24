@@ -6,7 +6,7 @@ These pages contain the documentation for our Electronic monitoring system.
 
 Some instructions in this wiki only apply to specific versions of the hardware or software, and such cases will be noted. Currently two hardware (Control Box) version numbers are deployed, noted as (V1XX) which uses analog cameras and (V2XX) which uses digital cameras. Two major versions of the software exist noted as (EM1) based on debian xfce and (EM2) based on [karpix](https://github.com/Ecotrust-Canada/em-karpix-env) (linux from scratch).
 
-## Control Box Specs FAQ
+## Control Box Operating Environment FAQ
 
  * What is the power draw of the EM system with the maximum number of digital cameras (4?), sensors, and control box?
 The maximum draw I've measured with infrared (night vision) disabled is  2.5A at 12V. Cameras use about 300 mA, and the box uses under 1A. Other sensors are pretty negligible (tens of milliamps). I havn't tested with infrared turned on, but it could be significantly higher.
