@@ -1,4 +1,3 @@
-# Control Box
 
   * [Molex Connectors](#molex-connectors)
   * [Configure the control box](#configure-the-control-box)
@@ -9,6 +8,12 @@
 - [GPS](#gps)
 - [RFID](#rfid)
 - [HOME PORT FILE](#home-port-file)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>TOC generated with markdown-toc</a></i></small>
+
+
+
+# Control Box
 
 Before departing to install an EM system, test the box with sensors in your lab and pre-configure the em.conf (vessel configuration) file and home port file. Connect any cameras intended for the installation in the lab and configure them using a laptop computer as indicated below.
 
