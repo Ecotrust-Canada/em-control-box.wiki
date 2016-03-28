@@ -20,9 +20,20 @@ The connector family is Molex MX150L (it includes some other similar connector).
 
 ## Configure the control box
 
-Boot the box, and hit ctrl-alt-f1 to enter the config interface.
+For the most part, the control box should be pre-configured prior to installation but in the event it is not you will need to configure it. Also, each individual box may need to configured specifically to its boats PSI sensor.
+ 
+Boot the box, and hit ctrl-alt-f1 to enter the config interface. Enter the login and password. 
 
-(TODO: add config summary)
+At prompt type
+vi /etc/em.conf
+
+This will open the config file with the vi editor.
+
+You will then need to confirm that the a few things are configured correctly. They are:
+- # of Cameras
+- video_type
+- GPS Homeport information
+- PSI max, min and vmin.
 
 # Cameras
 
