@@ -5,7 +5,7 @@ To set up local networking with other computers outside the camera network, you 
 
 https://github.com/Ecotrust-Canada/em-control-box/blob/maint/templates/network.template
 
-![](https://github.com/Ecotrust-Canada/em-control-box/Box UI Screen.bmp)
+![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value. 
 
