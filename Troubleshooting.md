@@ -1,4 +1,23 @@
 
+- [Viewing raw sensor output](#viewing-raw-sensor-output)
+- [Data writing to OS drive. (EM1)](#data-writing-to-os-drive--em1-)
+- [Blank monitor or unclear picture.](#blank-monitor-or-unclear-picture)
+- [Camera screen blue/frozen (EM1)](#camera-screen-blue-frozen--em1-)
+- [PSI user interface red or saying no/low connection.](#psi-user-interface-red-or-saying-no-low-connection)
+- [PSI "OverVoltage" Problem](#psi--overvoltage--problem)
+- [Faulty Internal Amp](#faulty-internal-amp)
+- [GPS user interface red, saying "NO DATA".](#gps-user-interface-red--saying--no-data-)
+- [GPS user interface is red, saying "NO GPS FIX"](#gps-user-interface-is-red--saying--no-gps-fix-)
+- [RFID Scanner not scanning](#rfid-scanner-not-scanning)
+- [RFID scanner not counting](#rfid-scanner-not-counting)
+- [RFID scans show on screen but no noise.](#rfid-scans-show-on-screen-but-no-noise)
+- ["Using OS Disk" error message](#-using-os-disk--error-message)
+- [Camera Output Is Blank (V2XX)](#camera-output-is-blank--v2xx-)
+- [Missing Video Archives](#missing-video-archives)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 Local Networking
 
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
@@ -94,12 +113,13 @@ Replace the blown transistors and make sure the input line is clean of any erran
 ## RFID Scanner not scanning
 Test with more than one chip to ensure the problem is with the scanner.
 Ensure the connection into the control box is good and the wires are correctly inserted into the connector plug.
-Check over wire to see if any joins or kinks may have broken the connection. If the scanner has been used for many years ensure it has not worn to the aerial or chip.  
+Check over wire to see if any joins or kinks may have broken the connection. If the scanner has been used for many years ensure it has not worn to the aerial or chip. Check to see how scanner was mounted. RFID scanners should be mounted to a wooden block which in turn is mounted to the deck rail of the boat. If a scanner is mounted with metal bolts directly to a metal deck rail, signal interference may occur causing the RFID scanner to not perform properly. To test this, un-mount scanner and try scanning a known good RFID chip. If the scanner works, re-mount the scanner properly.
 
 ## RFID scanner not counting
-Sometimes the scanner looks as if it's not scanning but the scans are being registered in the system, and just not showing on the display. Scan a few chips and look for the green blinks inside the scanner if it is a translucent one. Either way, look inside `/mnt/data/RFID_DATA.CSV` and try to find your recent scans. If in fact they are there but not counting on the user display, know that this problem has been solved more than once by re-imaging the system. You can also open Putty with `sudo putty`, selecting ttys1 and scanning to see your scan pop up in that terminal as some characters.
+Sometimes the scanner looks as if it's not scanning but the scans are being registered in the system, and just not showing on the display. If the scanner is a translucent scanner, scan a few chips and look inside it for its green LED to blink. Either way, look inside `/mnt/data/RFID_DATA.CSV` and try to find your recent scans. If in fact they are there but not counting on the user display, know that this problem has been solved more than once by re-imaging the system. You can also open Putty (EM1 Only) with `sudo putty`, selecting ttys1 and scanning to see your scan pop up in that terminal as some characters.
  
 ## RFID scans show on screen but no noise.
+Ensure the horn is plugged in and its cabling is undamaged. Ensure the amp is wired correctly inside the control box. 
 Ensure the amp has power, on most amps a red light should be visible. Adjust the volume control and other settings to max.
 Test the connections from the amp to the control box are plugged securely. Ensure the speaker wire is connected and shows no sign of corrosion.
 View the horn to make sure it is not damaged. 
