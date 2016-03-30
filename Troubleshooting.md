@@ -34,23 +34,33 @@ If no data is being received try connecting a different camera to check if it is
 
 # Troubleshooting EM2 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
-##Local Networking
 
 ## EM Control Box not powering on
-1. Ensure power cable is plugged in correctly to correct port. Try to turn box on.
+1. Unplug all sensors from the box. Ensure power cable, VGA cable and keyboard cable are correctly plugged into their correct ports. Try to turn box on.
 2. Unplug power cable from box and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
-2a. Ensure box's internal battery is connected to box's PSU correctly. Measure battery terminals to ensure 12V is being provided by battery.
-3. Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check and replace the PSU's fuse.
-4. Check connection of box's main power button. Ensure it's two wires connect to the two correct pins on the motherboard (it's two pins should have red bases). Using a multi-meter test continuity by unplugging the wires from their pins and depressing the power button.
-5. Unplug motherboard's power cable and measure voltage across 
+  1. Open up box and ensure box's internal battery is connected to box's PSU correctly.
+  2. Measure battery terminals to ensure 12V is being provided by battery. 
+3. If, while unplugged from the boat's 12VDC power supply, the box powers up under battery power, check the pins, cables and connections of the red and black wires connected from the box's "Power" port to the upper two terminals on the PSU's "power in" side. Ensure they are all seated correctly and connected to the proper pins/terminals. The top most terminal on the PSU's "power in" side is positive and the second from the top is ground.
+4. Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check the PSU's fuse and replace as needed.
+5. Check connection of box's main power button. Ensure it's two wires connect to the two correct pins on the motherboard (its two pins should have red bases). Using a multi-meter test continuity by unplugging the wires from their pins and depressing the power button.
+6. Unplug motherboard's power cable and measure voltage across it. If its not getting 12V DC then ensure its connection to PSU is good.
+7. Ensure yellow wire from Power Relay to Pin Housing connected to box's main power button is connected correctly to pin#9 (lone pin).
+7. Check continuity of any screw on motherboard to all 4 of the big bolts on bottom of box (not the ones attached to the feet). If continuity = 0 then visually inspect under motherboard to see if any of those bolts are touching and shorting out the motherboard. If they are, back off bolts until they are not touching and try powering on the box again. If box successfully powers on after this it is advised that control box be replaced as the motherboard may be permanently faulty.
+8. If all else fails, replace control box.
 
+## Sensor Troubleshooting
+![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
+
+The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value.
+
+Depending on the sensor
+
+##Local Networking
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
 
 https://github.com/Ecotrust-Canada/em-control-box/blob/maint/templates/network.template
 
-![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
 
-The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value. 
 
 ## Viewing raw sensor output
 
