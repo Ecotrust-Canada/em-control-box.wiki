@@ -39,10 +39,10 @@ If no data is being received try connecting a different camera to check if it is
 ## EM Control Box not powering on
 1. Ensure power cable is plugged in correctly to correct port. Try to turn box on.
 2. Unplug power cable from box and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
-2a - Ensure box's internal battery is connected to box's PSU correctly. Measure battery terminals to ensure 12V is being provided by battery.
-3 - Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check and replace the PSU's fuse.
-4 - Check connection of box's main power button. Ensure it's two wires connect to the two correct pins on the motherboard (it's two pins should have red bases). Using a multi-meter test continuity by unplugging the wires from their pins and depressing the power button.
-5 - Unplug motherboard's power cable and measure voltage across 
+2a. Ensure box's internal battery is connected to box's PSU correctly. Measure battery terminals to ensure 12V is being provided by battery.
+3. Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check and replace the PSU's fuse.
+4. Check connection of box's main power button. Ensure it's two wires connect to the two correct pins on the motherboard (it's two pins should have red bases). Using a multi-meter test continuity by unplugging the wires from their pins and depressing the power button.
+5. Unplug motherboard's power cable and measure voltage across 
 
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
 
