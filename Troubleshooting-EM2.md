@@ -1,24 +1,18 @@
 - [Troubleshooting EM2 Control Boxes](#troubleshooting-em2-control-boxes)
-  * [EM Control Box not powering on](#em-control-box-not-powering-on)
-- [Troubleshooting EM2 Sensors](#troubleshooting-em2-sensors)
+  * [1 - EM Control Box not powering on](#1---em-control-box-not-powering-on)
+- [Troubleshooting EM2 Sensors and Peripherals](#troubleshooting-em2-sensors-and-peripherals)
   * [1 - Troubleshooting the Keyboard (ADD PHOTOS)](#1---troubleshooting-the-keyboard--add-photos-)
   * [2 - Troubleshooting the Monitor (ADD PHOTOS)](#2---troubleshooting-the-monitor--add-photos-)
   * [3 - Troubleshooting the RFID Scanner (ADD PHOTOS)](#3---troubleshooting-the-rfid-scanner--add-photos-)
-  * [Viewing raw sensor output](#viewing-raw-sensor-output)
-  * [Blank monitor or unclear picture.](#blank-monitor-or-unclear-picture)
-  * [PSI user interface red or saying no/low connection.](#psi-user-interface-red-or-saying-no-low-connection)
-  * [PSI "OverVoltage" Problem](#psi--overvoltage--problem)
-  * [Faulty Internal Amp](#faulty-internal-amp)
-  * [GPS user interface red, saying "NO DATA".](#gps-user-interface-red--saying--no-data-)
-  * [GPS user interface is red, saying "NO GPS FIX"](#gps-user-interface-is-red--saying--no-gps-fix-)
-  * [RFID Scanner not scanning](#rfid-scanner-not-scanning)
-  * [RFID scanner not counting](#rfid-scanner-not-counting)
-  * [RFID scans show on screen but no noise.](#rfid-scans-show-on-screen-but-no-noise)
-  * ["Using OS Disk" error message](#-using-os-disk--error-message)
-  * [Camera Output Is Blank (V2XX)](#camera-output-is-blank--v2xx-)
-  * [Missing Video Archives](#missing-video-archives)
-
+  * [4 - Troubleshooting the GPS Sensor (ADD PHOTOS)](#4---troubleshooting-the-gps-sensor--add-photos-)
+  * [5 - Troubleshooting the PSI Sensor (ADD PHOTOS)](#5---troubleshooting-the-psi-sensor--add-photos-)
+  * [6 - Troubleshooting the Horn (ADD PHOTOS)](#6---troubleshooting-the-horn--add-photos-)
+  * [7 - Troubleshooting the Digital Camera(s) (ADD PHOTOS)](#7---troubleshooting-the-digital-camera-s---add-photos-)
+  * [8 - Troubleshooting the Data Drive](#8---troubleshooting-the-data-drive)
+  * [Troubleshooting tips](#troubleshooting-tips)
+  
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 All steps in the below troubleshooting guide are meant to be done in order. If implementing a step does not resolve the issue, undo that step and move on to the next step.
 
@@ -26,7 +20,7 @@ All steps in the below troubleshooting guide are meant to be done in order. If i
 # Troubleshooting EM2 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
 
-## EM Control Box not powering on
+## 1 - EM Control Box not powering on
 1. Unplug all sensors from the box. Ensure power cable, VGA cable and keyboard cable are correctly plugged into their correct ports. Try to turn box on.
 
 2. **Unplug power cable from box** and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
@@ -156,7 +150,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 11. Replace the PSI sensor with a known good PSI sensor.
 
-## 5 - Troubleshooting the Horn (ADD PHOTOS)
+## 6 - Troubleshooting the Horn (ADD PHOTOS)
 
 1. Visually inspect the horn. Replace if damaged.
 
@@ -179,6 +173,51 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 10. Pull apart the splice in the horn cable and re-solder it correctly.
 
 11. Replace control box with known good control box.
+
+## 7 - Troubleshooting the Digital Camera(s) (ADD PHOTOS)
+
+1. Visually inspect the camera for noticable damage. You may need to replace the camera. You should also check the camera's seals and look inside the camera to see if there is water damage.
+
+2. Visually inspect the camera's ethernet cable for damage and/or to ensure it is connected properly to the camera and the POE injector (or POE switch if there are more than one camera). You may need to replace the cable.
+
+3. Open the camera and look to see if you can see the flashing LEDs that will tell you whether or not the camera is getting power. If there is no power, unplug both ends of the Ethernet cable and test the cable with an [Ethernet cable tester](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Ethernet%20Cable%20Tester.jpg?raw=true). Rewire the cable if needed plug it back in. Does the camera work now?
+
+4. Ensure that the camera's ethernet cable is plugged into the POE injector (or POE switch) correctly and that the POE injector/switch ethernet cable is plugged into the "CAMERA" ethernet port on the control box.
+
+5. Ensure that the POE injector/switch's power cable is connected correctly the the CAM PWR port on the control box. Check that the wires of that power cable are also connected correctly to the injector/switch on the other end. **NOTE** Many problems with the camera are often attributed to a loose connection between the POE Injector and the CAM PWR cables. The connection is rather weak and it's a problem that EcoTrust Canada is currently aware of and working on solving appropriately.
+
+6. Open the control box and ensure that the short Ethernet cable is properly connected from the box's Ethernet port to the Ethernet port on the motherboard. Visually check to see if the Motherboard's Ethernet port LEDs are blinking. If not, power is not getting to the camera and the likely culprit is the POE Injector/Switch or the CAM PWR port.
+
+7. Inspect the CAM PWR port. Unplug the power cable from it and measure the voltage across Pin#1 (Power) and ground. Ensure it is 12V DC. **NOTE** While the majority of the EM systems are capable of working for a time at less than 12V DC, the camera is the exception. It will not work with anything shy of 12V DC. Therefore, check to make sure the control box is getting 12V DC in from the boat's 12V DC power supply.
+
+8. Check to make sure the em.conf file is configured correctly to work with the camera(s) (see below).
+
+9. Check to make sure the camera(s) are configured correctly as per the instructions provided by their manufacturer (see below).
+
+10. Replace the camera with a known good camera.
+
+11. Replace the control box with a good camera.
+
+## 8 - Troubleshooting the Data Drive
+
+1. If the data drive is red in the GUI, first try re-seating the drive correctly in the data drive enclosure.
+
+2. Try replacing the data drive with a known good drive.
+
+2. Open the control box and ensure that the Data Drive Enclosure's SATA power cable and SATA data cable are seated correctly in their correct ports on the drive. Also ensure the other ends of those cables are seated correctly in their ports on the motherboard.
+
+3. Replace the data drive's SATA power cable and SATA data cable with known good cables.
+
+4. Ensure the data drive enclosure's power cable is drawing 12V DC from the motherboard by measuring the voltage across it and the ground. It may be hard to find the power pin inside the cable. To do so, gently rub your multi-meter's lead across all the pins until you find it.
+
+5. Replace the data drive enclosure with a known good enclosure.
+
+6. Replace the control box with a known good box.
+
+
+
+#EXTRA STUFF
+
 
 ##Local Networking
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
