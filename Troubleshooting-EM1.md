@@ -1,3 +1,9 @@
+- [Troubleshooting EM1 Control Boxes](#troubleshooting-em1-control-boxes)
+  * [Data writing to OS drive. (EM1)](#data-writing-to-os-drive--em1-)
+  * [Camera screen blue/frozen (EM1)](#camera-screen-blue-frozen--em1-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # Troubleshooting EM1 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM1%20Box.jpg?raw=true)
 
