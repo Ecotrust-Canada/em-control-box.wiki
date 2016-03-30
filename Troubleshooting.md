@@ -23,7 +23,7 @@
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM1%20Box.jpg?raw=true)
 
 ## Troubleshooting EM2 Control Boxes
-
+![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
 ##Local Networking
 
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
