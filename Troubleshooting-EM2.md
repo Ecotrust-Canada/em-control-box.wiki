@@ -24,16 +24,34 @@
 
 ## EM Control Box not powering on
 1. Unplug all sensors from the box. Ensure power cable, VGA cable and keyboard cable are correctly plugged into their correct ports. Try to turn box on.
+
 2. Unplug power cable from box and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
   1. Open up box and ensure box's internal battery is connected to box's PSU correctly.
-  2. Measure battery terminals to ensure 12V is being provided by battery. 
+  2. Measure battery terminals to ensure 12V is being provided by battery.
+
+  ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Inside%20of%20EM1%20Box.jpg?raw=true) 
+
 3. If, while unplugged from the boat's 12VDC power supply, the box powers up under battery power, check the pins, cables and connections of the red and black wires connected from the box's "Power" port to the upper two terminals on the PSU's "power in" side. Ensure they are all seated correctly and connected to the proper pins/terminals. The top most terminal on the PSU's "power in" side is positive and the second from the top is ground.
+
+  ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/PSU.jpg?raw=true) 
+
 4. Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check the PSU's fuse and replace as needed.
+
+  ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Main%20Power%20Button.jpg?raw=true)
+
 5. Check connection of box's main power button. Ensure it's two wires connect to the two correct pins on the motherboard (its two pins should have red bases). Using a multi-meter test continuity by unplugging the wires from their pins and depressing the power button.
+
+  ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Motherboard%20Power.jpg?raw=true)
+
 6. Unplug motherboard's power cable and measure voltage across it. If its not getting 12V DC then ensure its connection to PSU is good.
+
+  ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Power%20Relay.jpg?raw=true)
+
 7. Ensure yellow wire from Power Relay to Pin Housing connected to box's main power button is connected correctly to pin#9 (lone pin).
-7. Check continuity of any screw on motherboard to all 4 of the big bolts on bottom of box (not the ones attached to the feet). If continuity = 0 then visually inspect under motherboard to see if any of those bolts are touching and shorting out the motherboard. If they are, back off bolts until they are not touching and try powering on the box again. If box successfully powers on after this it is advised that control box be replaced as the motherboard may be permanently faulty.
-8. Replace control box.
+
+8. Check continuity of any screw on motherboard to all 4 of the big bolts on bottom of box (not the ones attached to the feet). If continuity = 0 then visually inspect under motherboard to see if any of those bolts are touching and shorting out the motherboard. If they are, back off bolts until they are not touching and try powering on the box again. If box successfully powers on after this it is advised that control box be replaced as the motherboard may be permanently faulty.
+
+9. Replace control box.
 
 ## Troubleshooting EM2 Sensors
 ![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
