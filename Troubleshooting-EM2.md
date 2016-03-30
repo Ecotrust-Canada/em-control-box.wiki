@@ -58,7 +58,8 @@ The screenshot above shows a fully functional system. Notice all sensor boxes ar
 
 Here's how to troubleshoot the various sensors and equipment that gets plugged into the control box.
 
-## 1 - Troubleshooting the Keyboard (ADD PHOTOS)
+## 1 - Troubleshooting the Keyboard
+![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Keyboard.jpg?raw=true)
 1. Inspect keyboard and its cable and Ensure it is plugged into one of the two USB ports on the front of the box.
 
 2. If neither USB ports work open control box and ensure that the short USB cables inside the box are connected from the two external box ports to any two of the motherboard's USB ports. You can try replacing those cables with known working cables.
@@ -227,6 +228,10 @@ https://github.com/Ecotrust-Canada/em-control-box/blob/maint/templates/network.t
 
 ## Troubleshooting tips
 1. When measuring Voltages inside the box, it is usually best to unplug the battery's cables. You can then plug the multi-meter's ground lead directly into the battery's ground cable which will leave your hands free to more precisely measure the voltage across any other part of the box without having to worry about accidentally shorting something. (ADD PHOTO)
+
+2. Visually check to make sure all wires inside the control box are properly crimped (EXAMPLE PHOTOS).
+
+
 
 ## Viewing raw sensor output
 
