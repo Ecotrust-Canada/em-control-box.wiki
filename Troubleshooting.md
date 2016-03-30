@@ -19,7 +19,7 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-# Troubleshooting EM1 Control Boxes
+# Troubleshooting Issues Specific to EM1 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM1%20Box.jpg?raw=true)
 
 ## Data writing to OS drive. (EM1)
@@ -32,7 +32,7 @@ Ensure there is power to the Ethernet switch and lights can be seen next to all 
 If all connections and cable are fine then try the command ping then the cameras IP address (eg ping 1.1.1.1) which will list what data is being received from the camera.
 If no data is being received try connecting a different camera to check if it is an internal camera error.  
 
-# Troubleshooting EM2 Control Boxes
+# Troubleshooting Issues Specific to EM2 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
 ##Local Networking
 
