@@ -60,7 +60,7 @@ The screenshot above shows a fully functional system. Notice all sensor boxes ar
 
 Here's how to troubleshoot the various sensors and equipment that gets plugged into the control box.
 
-## Troubleshooting the Keyboard (ADD PHOTOS)
+## 1 - Troubleshooting the Keyboard (ADD PHOTOS)
 1. Inspect keyboard and its cable and Ensure it is plugged into one of the two USB ports on the front of the box.
 
 2. If neither USB ports work open control box and ensure that the short USB cables inside the box are connected from the two external box ports to any two of the motherboard's USB ports. You can try replacing those cables with known working cables.
@@ -69,7 +69,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 4. Replace control box with known working control box.
 
-## Troubleshooting the Monitor (ADD PHOTOS)
+## 2 - Troubleshooting the Monitor (ADD PHOTOS)
 1. Inspect monitor and its cables and ensure that both the power cable and VGA cable are correctly plugged into their respective ports on the outside of the control box.
   1. The monitor is usually powered by the boat's AC power supply but a few boats do not have an on-board power supply. If this is the case, ensure that the monitor's power cable is connected properly to a 12V DC - 48V AC power inverter and that the inverter is wired correctly into the boat's 12V DC power supply.
 2. If the monitor is getting power but not displaying anything there's two things we can try.
@@ -78,7 +78,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 3. Replace monitor with a known good monitor.
 4. Replace control box with a known good control box.
 
-## Troubleshooting the RFID Scanner (ADD PHOTOS)
+## 3 - Troubleshooting the RFID Scanner (ADD PHOTOS)
 1. Visually inspect the RFID Scanner. Ensure that the RFID scanner is mounted against a wooden block and that if it is mounted with metal bolts, that those bolts are making no contact to anything else that is made of metal as they can create signal interference if they are.
 2. Visually inspect the RFID Scanner's cable and ensure it is not damaged. It is likely that the cable will have been spliced during the installation. Ensure that the splice looks solid and secure.
 3. Ensure that the RFID Scanner's cable is plugged into the correct port on the control box.
