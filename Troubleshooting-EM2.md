@@ -1,16 +1,17 @@
 - [Troubleshooting EM2 Control Boxes](#troubleshooting-em2-control-boxes)
   * [1 - EM Control Box not powering on](#1---em-control-box-not-powering-on)
 - [Troubleshooting EM2 Sensors and Peripherals](#troubleshooting-em2-sensors-and-peripherals)
-  * [1 - Troubleshooting the Keyboard (ADD PHOTOS)](#1---troubleshooting-the-keyboard--add-photos-)
-  * [2 - Troubleshooting the Monitor (ADD PHOTOS)](#2---troubleshooting-the-monitor--add-photos-)
-  * [3 - Troubleshooting the RFID Scanner (ADD PHOTOS)](#3---troubleshooting-the-rfid-scanner--add-photos-)
-  * [4 - Troubleshooting the GPS Sensor (ADD PHOTOS)](#4---troubleshooting-the-gps-sensor--add-photos-)
-  * [5 - Troubleshooting the PSI Sensor (ADD PHOTOS)](#5---troubleshooting-the-psi-sensor--add-photos-)
-  * [6 - Troubleshooting the Horn (ADD PHOTOS)](#6---troubleshooting-the-horn--add-photos-)
-  * [7 - Troubleshooting the Digital Camera(s) (ADD PHOTOS)](#7---troubleshooting-the-digital-camera-s---add-photos-)
+  * [1 - Troubleshooting the Keyboard](#1---troubleshooting-the-keyboard)
+  * [2 - Troubleshooting the Monitor](#2---troubleshooting-the-monitor)
+  * [3 - Troubleshooting the RFID Scanner](#3---troubleshooting-the-rfid-scanner)
+  * [4 - Troubleshooting the GPS Sensor](#4---troubleshooting-the-gps-sensor)
+  * [5 - Troubleshooting the PSI Sensor](#5---troubleshooting-the-psi-sensor)
+  * [6 - Troubleshooting the Horn](#6---troubleshooting-the-horn)
+  * [7 - Troubleshooting the Digital Camera(s)](#7---troubleshooting-the-digital-camera-s-)
   * [8 - Troubleshooting the Data Drive](#8---troubleshooting-the-data-drive)
   * [Troubleshooting tips](#troubleshooting-tips)
-  
+ 
+
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
@@ -60,7 +61,12 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 ## 1 - Troubleshooting the Keyboard
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Keyboard.jpg?raw=true)
-1. Inspect keyboard and its cable and Ensure it is plugged into one of the two USB ports on the front of the box.
+
+1. Inspect keyboard and its cable and ensure it is plugged into one of the two USB ports on the front of the box.
+
+![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Inside%20Ports.jpg?raw=true)
+
+![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Motherboard%20Ports.jpg?raw=true)
 
 2. If neither USB ports work open control box and ensure that the short USB cables inside the box are connected from the two external box ports to any two of the motherboard's USB ports. You can try replacing those cables with known working cables.
 
@@ -68,7 +74,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 4. Replace control box with known working control box.
 
-## 2 - Troubleshooting the Monitor (ADD PHOTOS)
+## 2 - Troubleshooting the Monitor
 1. Inspect monitor and its cables and ensure that both the power cable and VGA cable are correctly plugged into their respective ports on the outside of the control box.
 
   1. Check that monitor's power light is on. The monitor is usually powered by the boat's AC power supply but a few boats do not have an on-board power supply. If this is the case, ensure that the monitor's power cable is connected properly to a 12V DC - 48V AC power inverter and that the inverter is wired correctly into the boat's 12V DC power supply.
@@ -83,7 +89,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 4. Replace control box with a known good control box.
 
-## 3 - Troubleshooting the RFID Scanner (ADD PHOTOS)
+## 3 - Troubleshooting the RFID Scanner
 
 1. Visually inspect the RFID Scanner. Ensure that the RFID scanner is mounted against a wooden block and that if it is mounted with metal bolts, that those bolts are making no contact to anything else that is made of metal as they can create signal interference if they are.
 
@@ -103,7 +109,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 9. Replace control box with known good control box.
 
-## 4 - Troubleshooting the GPS Sensor (ADD PHOTOS)
+## 4 - Troubleshooting the GPS Sensor
 
 1. Visually inspect the GPS Antenna. If it is mounted inside the wheelhouse (vs. out on the deck/roof), ensure it is not mounted near a lot of metal or other cables as transmission leakage from them can interfere with its ability to correctly acquire its signal. Also ensure that it is able to "see" the sky (i.e, make sure its not mounted inside a closet).
 
@@ -123,7 +129,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 9. Replace control box with known good control box.
 
-## 5 - Troubleshooting the PSI Sensor (ADD PHOTOS)
+## 5 - Troubleshooting the PSI Sensor
 
 1. Visually inspect the PSI Sensor if able. This should be easy to do if it's mounted inside the ship somewhere (likely the engine room). If it is mounted outside near the hauler, it may be sealed in wax-cloth or something similar and you won't be able to access the sensor. Check the sensor for rust/corrosion. Check the sensor's cable and its splice. Ensure the splice looks connected, secure and waterproof. You may need to re-splice the cable if not.
 
@@ -151,7 +157,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 11. Replace the PSI sensor with a known good PSI sensor.
 
-## 6 - Troubleshooting the Horn (ADD PHOTOS)
+## 6 - Troubleshooting the Horn
 
 1. Visually inspect the horn. Replace if damaged.
 
@@ -175,7 +181,7 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 11. Replace control box with known good control box.
 
-## 7 - Troubleshooting the Digital Camera(s) (ADD PHOTOS)
+## 7 - Troubleshooting the Digital Camera(s)
 
 1. Visually inspect the camera for noticable damage. You may need to replace the camera. You should also check the camera's seals and look inside the camera to see if there is water damage.
 
