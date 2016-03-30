@@ -1,7 +1,11 @@
-- [Viewing raw sensor output](#viewing-raw-sensor-output)
-  * [Data writing to OS drive. (EM1)](#data-writing-to-os-drive--em1-)
+- [Troubleshooting EM2 Control Boxes](#troubleshooting-em2-control-boxes)
+  * [EM Control Box not powering on](#em-control-box-not-powering-on)
+- [Troubleshooting EM2 Sensors](#troubleshooting-em2-sensors)
+  * [1 - Troubleshooting the Keyboard (ADD PHOTOS)](#1---troubleshooting-the-keyboard--add-photos-)
+  * [2 - Troubleshooting the Monitor (ADD PHOTOS)](#2---troubleshooting-the-monitor--add-photos-)
+  * [3 - Troubleshooting the RFID Scanner (ADD PHOTOS)](#3---troubleshooting-the-rfid-scanner--add-photos-)
+  * [Viewing raw sensor output](#viewing-raw-sensor-output)
   * [Blank monitor or unclear picture.](#blank-monitor-or-unclear-picture)
-  * [Camera screen blue/frozen (EM1)](#camera-screen-blue-frozen--em1-)
   * [PSI user interface red or saying no/low connection.](#psi-user-interface-red-or-saying-no-low-connection)
   * [PSI "OverVoltage" Problem](#psi--overvoltage--problem)
   * [Faulty Internal Amp](#faulty-internal-amp)
@@ -16,8 +20,6 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Troubleshooting EM2 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
