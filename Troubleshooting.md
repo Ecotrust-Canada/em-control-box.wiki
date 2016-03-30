@@ -20,6 +20,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Troubleshooting EM1 Control Boxes
+![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM1%20Box.jpg?raw=true)
 
 ## Troubleshooting EM2 Control Boxes
 
