@@ -20,6 +20,8 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+All steps in the below troubleshooting guide are meant to be done in order. If implementing a step does not resolve the issue, undo that step and move on to the next step.
+
 
 # Troubleshooting EM2 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
@@ -29,7 +31,7 @@
 
 2. **Unplug power cable from box** and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
   1. Open up box and ensure box's internal battery is connected to box's PSU correctly.
-  2. Measure battery terminals to ensure 12V is being provided by battery.
+  2. Measure battery terminals to ensure ~12V is being provided by battery.
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Inside%20of%20EM1%20Box.jpg?raw=true) 
 
@@ -37,7 +39,7 @@
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/PSU.jpg?raw=true) 
 
-4. Plug box's power cable back in and measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check the PSU's fuse and replace as needed.
+4. Plug box's power cable back in and measure voltage across PSU's positive out terminal and any ground, ensuring ~12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check the PSU's fuse and replace as needed.
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Main%20Power%20Button.jpg?raw=true)
 
@@ -45,7 +47,7 @@
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Motherboard%20Power.jpg?raw=true)
 
-6. Unplug motherboard's power cable and measure voltage across it. If its not getting 12V DC then ensure its connection to PSU is good.
+6. Unplug motherboard's power cable and measure voltage across it. If its not getting ~12V DC then ensure its connection to PSU is good.
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Power%20Relay.jpg?raw=true)
 
@@ -55,7 +57,7 @@
 
 9. Replace control box with known working control box.
 
-# Troubleshooting EM2 Sensors
+# Troubleshooting EM2 Sensors and Peripherals
 ![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value.
@@ -73,23 +75,110 @@ Here's how to troubleshoot the various sensors and equipment that gets plugged i
 
 ## 2 - Troubleshooting the Monitor (ADD PHOTOS)
 1. Inspect monitor and its cables and ensure that both the power cable and VGA cable are correctly plugged into their respective ports on the outside of the control box.
-  1. The monitor is usually powered by the boat's AC power supply but a few boats do not have an on-board power supply. If this is the case, ensure that the monitor's power cable is connected properly to a 12V DC - 48V AC power inverter and that the inverter is wired correctly into the boat's 12V DC power supply.
+
+  1. Check that monitor's power light is on. The monitor is usually powered by the boat's AC power supply but a few boats do not have an on-board power supply. If this is the case, ensure that the monitor's power cable is connected properly to a 12V DC - 48V AC power inverter and that the inverter is wired correctly into the boat's 12V DC power supply.
+
 2. If the monitor is getting power but not displaying anything there's two things we can try.
+
   1. Replace the monitor's VGA cable with a known good VGA cable and ensure it's connection from the back of the monitor to the control box is good.
+
   2. Open the control box up and check that the short internal VGA cable is correctly connected from the box's external VGA port to the motherboard's VGA port. If it is, try replacing the short VGA cable with a known good cable. **NOTE** Some of the newer EM2 boxes make use of a male-to-male VGA cable instead of the older male-to-female cables.
+
 3. Replace monitor with a known good monitor.
+
 4. Replace control box with a known good control box.
 
 ## 3 - Troubleshooting the RFID Scanner (ADD PHOTOS)
+
 1. Visually inspect the RFID Scanner. Ensure that the RFID scanner is mounted against a wooden block and that if it is mounted with metal bolts, that those bolts are making no contact to anything else that is made of metal as they can create signal interference if they are.
+
 2. Visually inspect the RFID Scanner's cable and ensure it is not damaged. It is likely that the cable will have been spliced during the installation. Ensure that the splice looks solid and secure.
+
 3. Ensure that the RFID Scanner's cable is plugged into the correct port on the control box.
-4. Unplug the RFID cable from the control box and, using a multi-meter, measure the voltage across its pin#1 and pin#4. Ensure it is getting 12VDC from the control box.
+
+4. Unplug the RFID cable from the control box and, using a multi-meter, measure the voltage across its pin#1 and ground. Ensure it is getting ~12VDC from the control box.
+
 5. Open the control box and ensure that all 4 of the RFID port's pins are seated correctly and in the correct positions (1 = Red/Power, 2 = Blue/Serial out, 3 = White/Serial in, 4 = Ground).
+
 6. Ensure that the RFID's serial wires (blue and white) are plugged into the correct serial port (COM2) on the Motherboard and that the wires are connecting with COM2's pin#2 (white) and pin#3 (blue).
-7. Inspect the raw data of the serial port (see below).
+
+7. Inspect the raw data of the serial port (see below) to see if the issue is a GUI issue.
+
 8. Plug in known working RFID scanner to box and try it. If it works, your RFID scanner needs to be replaced and reinstalled.
+
 9. Replace control box with known good control box.
+
+## 4 - Troubleshooting the GPS Sensor (ADD PHOTOS)
+
+1. Visually inspect the GPS Antenna. If it is mounted inside the wheelhouse (vs. out on the deck/roof), ensure it is not mounted near a lot of metal or other cables as transmission leakage from them can interfere with its ability to correctly acquire its signal. Also ensure that it is able to "see" the sky (i.e, make sure its not mounted inside a closet).
+
+2. Visually inspect the GPS cable and ensure it is not damaged. Replace if it is. Ensure it is plugged into the Antenna correctly and the other end is connected to the correct port on the control box.
+
+3. Unplug the GPS cable from the control box and, using a multi-meter, measure the voltage across its pin#1 and ground. Ensure it is getting ~12VDC from the control box.
+
+4. Ensure that the GPS cable's wires have been connected to the female MOLEX connector properly. Pin#1=Red, Pin#2=White, Pin#3=Gray, Pin#4=Orange,Purple,Red/White,Black. Ensure that the Orange/White wire is terminated and taped off to prevent shorting. ADD PHOTO
+
+5. Open the control box and ensure that all 4 of the GPS port's pins are seated correctly and in the correct positions (1 = Red/Power, 2 = Blue/Serial out, 3 = White/Serial in, 4 = Ground).
+
+6. Ensure that the GPS's serial wires (blue and white) are plugged into the correct serial port (COM1) on the Motherboard and that the wires are connecting with COM1's pin#2 (white) and pin#3 (blue).
+
+7. Inspect the raw data of the serial port (see below) to see if the issue is a GUI issue.
+
+8. Replace the GPS antenna with a known good GPS antenna and try it. If it works, your original GPS antenna is faulty. If it still doesn't work, replace the GPS cable as well and try it.
+
+9. Replace control box with known good control box.
+
+## 5 - Troubleshooting the PSI Sensor (ADD PHOTOS)
+
+1. Visually inspect the PSI Sensor if able. This should be easy to do if it's mounted inside the ship somewhere (likely the engine room). If it is mounted outside near the hauler, it may be sealed in wax-cloth or something similar and you won't be able to access the sensor. Check the sensor for rust/corrosion. Check the sensor's cable and its splice. Ensure the splice looks connected, secure and waterproof. You may need to re-splice the cable if not.
+
+2. Ensure the PSI cable is plugged into the correct port on the control box.
+
+3. Unplug the PSI cable from the control box and, using a multi-meter, measure the voltage across its pin#1 and ground. Ensure it is getting ~12VDC from the control box.
+
+4. Ensure that the PSI cable's wires have been connected to the female MOLEX connector properly. Pin#1=Red/Power, Pin#3=White/Signal, Pin#4=Black/Ground. ADD PHOTO
+
+5. Open the control box and ensure that all 3 of the PSI port's pins are seated correctly and in the correct positions (1 = Red/Power, 3 = White/Signal in, 4 = Ground).
+
+6. Ensure that the PSI's signal wire (white) is connected to the box's resistor board correctly (Position#2 beside the red wire in the 4-pin housing).
+
+7. Ensure that the two other white wires in the 4-pin housing on the resistor board are secure and connected to the Arduino correctly (Position 3 of the resistor board to A0 pin on Arduino. Position 4 of the resistor board goes to A1 pin on the Arduino).
+
+8. Ensure that the Arduino is connected to the motherboard properly via its micro-USB to USB cable. You should see a flashing LED on the Arduino if it is.
+
+7. Inspect the raw data output of the Arduino to see if the issue is a GUI issue.
+
+8. Ensure Arduino has been properly flashed. Run "Flashard 5V" in the OS.
+
+9. Replace the control box with a known good control box.
+
+10. Pull apart the splice in the PSI cable and re-solder it correctly.
+
+11. Replace the PSI sensor with a known good PSI sensor.
+
+## 5 - Troubleshooting the Horn (ADD PHOTOS)
+
+1. Visually inspect the horn. Replace if damaged.
+
+2. Visually inspect the horn's cable. Ensure the splice is secure and solid.
+
+3. Unplug the horn from the control box and replace with a known working horn.
+
+4. Open the control box and measure continuity between the Horn's Pin#4 (Ground) and the box's ground. Continuity should = 0. If not, check the horn's ground cable and pin to make sure it is connected from pin#4 of the horn port to the negative terminal block.
+
+5. Ensure that the Horn's signal cable (blue) and pin are properly connected from pin#3 in the Horn port to the control box's amp.
+
+6. Ensure that the Arduino is connected to the motherboard properly via its micro-USB to USB cable. You should see a flashing LED on the Arduino if it is.
+
+7. Ensure that the amp's power wire (red) is properly connnect to the box's positive terminal block and that the amp's signal-in wire (white) is properly connected to the 11 pin on the Arduino.
+
+8. Replace amp with a known working amp.
+
+9. Ensure Arduino has been properly flashed. Run "Flashard 5V" in the OS.
+
+10. Pull apart the splice in the horn cable and re-solder it correctly.
+
+11. Replace control box with known good control box.
 
 ##Local Networking
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
@@ -97,6 +186,8 @@ To set up local networking with other computers outside the camera network, you 
 https://github.com/Ecotrust-Canada/em-control-box/blob/maint/templates/network.template
 
 
+## Troubleshooting tips
+1. When measuring Voltages inside the box, it is usually best to unplug the battery's cables. You can then plug the multi-meter's ground lead directly into the battery's ground cable which will leave your hands free to more precisely measure the voltage across any other part of the box without having to worry about accidentally shorting something. (ADD PHOTO)
 
 ## Viewing raw sensor output
 
