@@ -25,7 +25,7 @@
 ## EM Control Box not powering on
 1. Unplug all sensors from the box. Ensure power cable, VGA cable and keyboard cable are correctly plugged into their correct ports. Try to turn box on.
 
-2. Unplug power cable from box and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
+2. **Unplug power cable from box** and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
   1. Open up box and ensure box's internal battery is connected to box's PSU correctly.
   2. Measure battery terminals to ensure 12V is being provided by battery.
 
@@ -35,7 +35,7 @@
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/PSU.jpg?raw=true) 
 
-4. Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check the PSU's fuse and replace as needed.
+4. Plug box's power cable back in and measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check the PSU's fuse and replace as needed.
 
   ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Main%20Power%20Button.jpg?raw=true)
 
@@ -51,14 +51,43 @@
 
 8. Check continuity of any screw on motherboard to all 4 of the big bolts on bottom of box (not the ones attached to the feet). If continuity = 0 then visually inspect under motherboard to see if any of those bolts are touching and shorting out the motherboard. If they are, back off bolts until they are not touching and try powering on the box again. If box successfully powers on after this it is advised that control box be replaced as the motherboard may be permanently faulty.
 
-9. Replace control box.
+9. Replace control box with known working control box.
 
-## Troubleshooting EM2 Sensors
+# Troubleshooting EM2 Sensors
 ![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value.
 
-Depending on the sensor
+Here's how to troubleshoot the various sensors and equipment that gets plugged into the control box.
+
+## Troubleshooting the Keyboard (ADD PHOTOS)
+1. Inspect keyboard and its cable and Ensure it is plugged into one of the two USB ports on the front of the box.
+
+2. If neither USB ports work open control box and ensure that the short USB cables inside the box are connected from the two external box ports to any two of the motherboard's USB ports. You can try replacing those cables with known working cables.
+
+3. Replace keyboard with known working keyboard.
+
+4. Replace control box with known working control box.
+
+## Troubleshooting the Monitor (ADD PHOTOS)
+1. Inspect monitor and its cables and ensure that both the power cable and VGA cable are correctly plugged into their respective ports on the outside of the control box.
+  1. The monitor is usually powered by the boat's AC power supply but a few boats do not have an on-board power supply. If this is the case, ensure that the monitor's power cable is connected properly to a 12V DC - 48V AC power inverter and that the inverter is wired correctly into the boat's 12V DC power supply.
+2. If the monitor is getting power but not displaying anything there's two things we can try.
+  1. Replace the monitor's VGA cable with a known good VGA cable and ensure it's connection from the back of the monitor to the control box is good.
+  2. Open the control box up and check that the short internal VGA cable is correctly connected from the box's external VGA port to the motherboard's VGA port. If it is, try replacing the short VGA cable with a known good cable. **NOTE** Some of the newer EM2 boxes make use of a male-to-male VGA cable instead of the older male-to-female cables.
+3. Replace monitor with a known good monitor.
+4. Replace control box with a known good control box.
+
+## Troubleshooting the RFID Scanner (ADD PHOTOS)
+1. Visually inspect the RFID Scanner. Ensure that the RFID scanner is mounted against a wooden block and that if it is mounted with metal bolts, that those bolts are making no contact to anything else that is made of metal as they can create signal interference if they are.
+2. Visually inspect the RFID Scanner's cable and ensure it is not damaged. It is likely that the cable will have been spliced during the installation. Ensure that the splice looks solid and secure.
+3. Ensure that the RFID Scanner's cable is plugged into the correct port on the control box.
+4. Unplug the RFID cable from the control box and, using a multi-meter, measure the voltage across its pin#1 and pin#4. Ensure it is getting 12VDC from the control box.
+5. Open the control box and ensure that all 4 of the RFID port's pins are seated correctly and in the correct positions (1 = Red/Power, 2 = Blue/Serial out, 3 = White/Serial in, 4 = Ground).
+6. Ensure that the RFID's serial wires (blue and white) are plugged into the correct serial port (COM2) on the Motherboard and that the wires are connecting with COM2's pin#2 (white) and pin#3 (blue).
+7. Inspect the raw data of the serial port (see below).
+8. Plug in known working RFID scanner to box and try it. If it works, your RFID scanner needs to be replaced and reinstalled.
+9. Replace control box with known good control box.
 
 ##Local Networking
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
