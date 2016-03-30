@@ -19,7 +19,7 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-# Troubleshooting Issues Specific to EM1 Control Boxes
+# Troubleshooting EM1 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM1%20Box.jpg?raw=true)
 
 ## Data writing to OS drive. (EM1)
@@ -32,9 +32,17 @@ Ensure there is power to the Ethernet switch and lights can be seen next to all 
 If all connections and cable are fine then try the command ping then the cameras IP address (eg ping 1.1.1.1) which will list what data is being received from the camera.
 If no data is being received try connecting a different camera to check if it is an internal camera error.  
 
-# Troubleshooting Issues Specific to EM2 Control Boxes
+# Troubleshooting EM2 Control Boxes
 ![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/EM2%20Box.jpg?raw=true)
 ##Local Networking
+
+## EM Control Box not powering on
+1 - Ensure power cable is plugged in correctly to correct port. Try to turn box on.
+2 - Unplug power cable from box and ensure power cable is connected to boat's 12V DC power supply. Measure power supply voltage to ensure ~12DC is being provided.
+2a - Ensure box's internal battery is connected to box's PSU correctly. Measure battery terminals to ensure 12V is being provided by battery.
+3 - Measure voltage across PSU's positive out terminal and any ground, ensuring 12V is leaving PSU. Be careful not to accidentally short out box. If voltage = 0 then check and replace the PSU's fuse.
+4 - Check connection of box's main power button. Ensure it's two wires connect to the two correct pins on the motherboard (it's two pins should have red bases). Using a multi-meter test continuity by unplugging the wires from their pins and depressing the power button.
+5 - Unplug motherboard's power cable and measure voltage across 
 
 To set up local networking with other computers outside the camera network, you need to copy the following file to the /var/ directory, so you have a file like "/var/network" if you want to ssh into the box.
 
