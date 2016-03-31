@@ -53,7 +53,7 @@ All steps in the below troubleshooting guide are meant to be done in order. If i
 9. Replace control box with known working control box.
 
 # Troubleshooting EM2 Sensors and Peripherals
-![](https://raw.githubusercontent.com/Ecotrust-Canada/em-control-box/wiki/Box%20UI%20Screen.jpg)
+![](https://github.com/Ecotrust-Canada/em-control-box/blob/wiki/Multi-Camera%20Box%20UI%20Screen.jpg?raw=true)
 
 The screenshot above shows a fully functional system. Notice all sensor boxes are green and double check all the information such as time/date and GPS location are correct and PSI and HD disk space are at an expected value.
 
