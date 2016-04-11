@@ -258,7 +258,9 @@ For the Arduino
 screen /dev/ttyUSB0
 ```
 
-This will stream raw sensor output to the screen. To see the RFID output, you must now scan a tag. If you don't see anything from any of these, there's almost certainly an issue at the physical layer (like the sensor is not connected)
+This will stream raw sensor output to the screen. To see the RFID output, you must now scan a tag. If you don't see anything from any of these, there's almost certainly an issue at the physical layer (like the sensor is not connected).
+
+To disconnect from this 'screen' session, type ctrl-a , and then ctrl-k
 
  
 ## Blank monitor or unclear picture.
