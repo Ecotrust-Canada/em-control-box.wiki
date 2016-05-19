@@ -14,6 +14,8 @@ vtr_password=<NOAA PROVIDED ELOG PASSWORD FOR FISHERMAN>
 The vtr_username parameter should be the same as the "vrn", and should be a 6 digit numeric "vessel permit number".
 The vtr_password is a password provided to the fisherman by NOAA. This allows the fisherman to use the app, and to submit data to NOAA on his own, or through the service provider.
 
+You must reboot the system after setting these parameters.
+
 ## Using the Elog
 
 See the MS Word Documentation prepared for this purpose. The Elog software isn't open source and so the instructions are not provided on GitHub. Ask Ecotrust Canada.
