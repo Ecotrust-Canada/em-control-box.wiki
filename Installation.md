@@ -117,3 +117,12 @@ HOME_PORT_DATA=/opt/em/public/westport.kml
 
 
 Restart the system. You should see a home port indicator in the UI.
+
+### Manually copy a HomePort file to the box.
+
+Copy your homeport KML <file>.kml provided by Ecotrust's GIS team to a FAT32 USB drive. Insert and mount the USB drive in the box, and copy the homeport file to /var/em/ . Reference is path in your em.conf as above (HOME_PORT_DATA=/var/em/<file>.kml)
+
+```
+em mountusb
+cp /tmp/usb/<file>.kml /var/em/
+```
