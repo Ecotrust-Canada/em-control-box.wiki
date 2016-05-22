@@ -75,20 +75,20 @@ date
 
 To list available zones:
 ```
-timedatectl list-timezones
+ls /usr/share/zoneinfo/
 ```
 
 To set the timezone (use your timezone based on files in /usr/share/zoneinfo instead of Toronto):
 ```
 cd /var/em
 rm timezone
-ln -s /usr/share/zoneinfo/Canada/Toronto timezone
+ln -s /usr/share/zoneinfo/America/Toronto timezone
 ```
 
 then typing "ls -l" should show an active link like
 
 ```
- timezone -> /usr/share/zoneinfo/Canada/Toronto
+ timezone -> /usr/share/zoneinfo/America/Toronto
 ```
 
 ## Replacing an Amplifier
