@@ -27,6 +27,7 @@ When installing a control box, Make sure to consult with the vessel owner and ar
 
 All sensors should be labeled with a permanent marker and white electrical tape. The EM box AC Adapter (on applicable models) should be taped at the plug on the brick as they fall out. Extra wires should be coiled up and taped, then hung somewhere safe and out of the way. Zip ties and wire cable holds are great to keep wires in place and looking nice. Any monitor and USB extenders should be taped or tied, to prevent disconnection at sea.
 
+As part of setup, you should set the timezone on the control box. See: https://github.com/Ecotrust-Canada/em-control-box/wiki/Servicing#setting-the-timezone
 ## Molex Connectors
 
 The connector family is Molex MX150L (it includes some other similar connector). The exact series is 19418. PDF docs here: http://www.mouser.com/pdfdocs/MolexMX150SealedConnectorSystem.pdf
@@ -88,7 +89,6 @@ Thread size: 18 NPT (national pipe thread), 1/4 inch ID. Vessel operators may kn
 GPS installation is done on the mast, or on the underside of the roof of a vessel. Test the GPS response for a few minutes in the user interface before securing the GPS fully. The GPS also needs to be clear of other radio frequency devices such as  VHF , Radar , Sat phones and other GPS units. Again the wire should be installed clean and tight on its run into the wheel house. Crimp the GPS wires as follows to connect to the box.
 
 [data sheet](http://static.garmincdn.com/pumac/GPS_19x_HVS_Tech_Specs_EN.pdf)
-
 
 ```
 GPS TX (Grey) - Control box RX (White), pin 3
