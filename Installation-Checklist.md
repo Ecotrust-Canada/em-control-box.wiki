@@ -51,7 +51,8 @@ TOOLS/PARTS
 * Affix measuring strips
 * Fill in vessel information on VMP (attached)
 * Check the expected files are captured on the data drive.
-* Take photographs of:
+
+Take photographs of:
 * The vessel
 * Installed control box
 * Installed monitor with screen shot
