@@ -45,7 +45,7 @@ TOOLS/PARTS
 * Configure a fake home port to test video recording.
 * Copy video samples and send to the team.
 * Configure the vessel name and VRN in /etc/vms.conf
-* Set vessel timezone. Ensure time is being set correctly by GPS.
+* Set vessel timezone. Ensure time is being set correctly by GPS. https://github.com/Ecotrust-Canada/em-control-box/wiki/Servicing#setting-the-timezone
 * Identify the best location for the three cameras and mount them to the vessel
 * Discuss the best placement for measuring strips with fisherman
 * Affix measuring strips
