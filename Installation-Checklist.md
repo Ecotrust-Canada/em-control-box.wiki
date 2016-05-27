@@ -64,8 +64,7 @@ Take photographs of:
 * Screen shot of camera 3 view
 
 Configuration:
-* Configure cameras to our tested settings.
-* Configure the vessel name and VRN in /etc/em.conf
+Follow the instructions [here](https://github.com/Ecotrust-Canada/em-control-box/wiki/Installation#configure-the-control-box) for configuring /etc/em.conf . Remember:
 * Configure a fake home port to test video recording.
 * Configure a real home port KML and verify video pauses.
-* 
+* Set the normal and slow framerate.
