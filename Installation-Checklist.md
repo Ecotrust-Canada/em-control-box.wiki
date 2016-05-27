@@ -34,7 +34,6 @@ TOOLS/PARTS
 * Identify and connect peripheral cables (GPS, PSI, cameras, RFID) as applicable
 * Install blank hard drive.
 * Power on the EM box.
-* Configure cameras to our tested settings.
 * Ensure all signals green in UI.
 * Operate hydraulics to test PSI response.
 * Plugin Battery Leads
@@ -42,9 +41,7 @@ TOOLS/PARTS
 * Copy a data sample to USB
 * Note HDD and Control box serial numbers. # m9
 * Set home port geometry, and verify video recording pauses at port.
-* Configure a fake home port to test video recording.
 * Copy video samples and send to the team.
-* Configure the vessel name and VRN in /etc/vms.conf
 * Set vessel timezone. Ensure time is being set correctly by GPS. https://github.com/Ecotrust-Canada/em-control-box/wiki/Servicing#setting-the-timezone
 * Identify the best location for the three cameras and mount them to the vessel
 * Discuss the best placement for measuring strips with fisherman
@@ -65,3 +62,10 @@ Take photographs of:
 * Screen shot of camera 2 view
 * Camera 3 location
 * Screen shot of camera 3 view
+
+Configuration:
+* Configure cameras to our tested settings.
+* Configure the vessel name and VRN in /etc/em.conf
+* Configure a fake home port to test video recording.
+* Configure a real home port KML and verify video pauses.
+* 
