@@ -29,7 +29,7 @@ TOOLS/PARTS
 * Wire
 * RFID Chips (300 per boat)
 
-### When Installing An EM System, Remember To:
+### Installation Procedure
 
 * Connect EM power (12V direct or AC adapter to 110V)
 * Identify and connect peripheral cables (GPS, PSI, cameras, RFID) as applicable
