@@ -1,7 +1,8 @@
-# What You Need for Installing
+# Installation Checklist
+
+### What You Need to Bring for Installing
 
 Bring extra sensors and an extra control box if travelling far.
-
 * Everything from the [Servicing Checklist](Servicing Checklist)
 * It is preferred the vessel powers the box using a 12V source, but if this isn’t readily available, you may need 110V AC/DC adapter.
 * EM hard drive key if applicable
@@ -28,7 +29,7 @@ TOOLS/PARTS
 * Wire
 * RFID Chips (300 per boat)
 
-# When Installing An EM System, Remember To:
+### When Installing An EM System, Remember To:
 
 * Connect EM power (12V direct or AC adapter to 110V)
 * Identify and connect peripheral cables (GPS, PSI, cameras, RFID) as applicable
@@ -49,7 +50,7 @@ TOOLS/PARTS
 * Fill in vessel information on VMP (attached)
 * Check the expected files are captured on the data drive.
 
-Take photographs of:
+### Take photographs
 * The vessel
 * Installed control box
 * Installed monitor with screen shot
@@ -63,7 +64,7 @@ Take photographs of:
 * Camera 3 location
 * Screen shot of camera 3 view
 
-Configuration:
+### Configuration
 Follow the instructions [here](https://github.com/Ecotrust-Canada/em-control-box/wiki/Installation#configure-the-control-box) for configuring /etc/em.conf . Remember:
 * Configure a fake home port to test video recording.
 * Configure a real home port KML and verify video pauses.
