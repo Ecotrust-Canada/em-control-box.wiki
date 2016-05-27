@@ -46,10 +46,30 @@ vi /etc/em.conf
 This will open the config file with the vi editor.
 
 You will then need to confirm that the a few things are configured correctly. They are:
-- # of Cameras
+- # of Cameras (for digital, for analog it's used for the camera port index).
+```
+cam=1
+```
 - video_type
+```
+video_type=digital
+```
 - GPS Homeport information
+```
+HOME_PORT_DATA=/opt/em/public/westport.kml
+```
 - PSI max, min and vmin.
+```
+psi_vmin=0.9
+psi_high_threshold=650
+psi_low_threshold=50
+```
+- Framerate, while fishing or steaming, and how long to wait before switching from normal to slow framerate.
+```
+video_fps_slow=5
+video_fps_normal=15
+fps_low_delay=1
+```
 
 # Cameras
 
