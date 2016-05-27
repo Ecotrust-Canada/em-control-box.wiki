@@ -50,15 +50,15 @@ You will then need to confirm that the a few things are configured correctly. Th
 ```
 cam=1
 ```
-- video_type
+- Video type, should be analog or digital.
 ```
 video_type=digital
 ```
-- GPS Homeport information
+- GPS Homeport information, the full path of a KML file of the home port.
 ```
 HOME_PORT_DATA=/opt/em/public/westport.kml
 ```
-- PSI max, min and vmin.
+- PSI max, min and vmin. psi_vmin should be set to a value that produces about 20PSI on the gauge when idle. It's used to compensate for resistance in the PSI wire or sensor as they age. The thresholds should be somewhere between the idle value and hauling pressure value. Suppose, after setting the psi_vmin to 0.9 the idle value is 20PSI and the hauling pressure is 1000PSI. These values may work well.
 ```
 psi_vmin=0.9
 psi_high_threshold=650
