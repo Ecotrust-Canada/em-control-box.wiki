@@ -1,3 +1,11 @@
+- [Materials](#materials)
+- [Electrical Specs](#electrical-specs)
+- [Wire Color Code](#wire-color-code)
+- [Physical Assembly](#physical-assembly)
+  * [How To Set Up A New Control Box after it's assembled.](#how-to-set-up-a-new-control-box-after-it-s-assembled)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Materials
 
