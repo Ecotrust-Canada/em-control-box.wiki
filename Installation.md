@@ -36,7 +36,7 @@ The connector family is Molex MX150L (it includes some other similar connector).
 
 ## Configure the control box
 
-For the most part, the control box should be pre-configured prior to installation but in the event it is not you will need to configure it. Also, each individual box may need to configured specifically to its boats PSI sensor.
+For the most part, the control box should be pre-configured prior to installation but in the event it is not you will need to configure it. Also, each individual box may need to configured specifically to its boats PSI sensor. The config file settings are described in comments there as well (lines beginning with "#"): Here's a basic config file: https://github.com/Ecotrust-Canada/em-control-box/blob/master/src/em.conf
  
 Boot the box, and hit ctrl-alt-f1 to enter the config interface. Enter the login and password. 
 
