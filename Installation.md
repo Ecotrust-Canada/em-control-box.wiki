@@ -41,9 +41,17 @@ For the most part, the control box should be pre-configured prior to installatio
 Boot the box, and hit ctrl-alt-f1 to enter the config interface. Enter the login and password. 
 
 At prompt type
-vi /etc/em.conf
 
-This will open the config file with the vi editor.
+```
+vi /etc/em.conf
+```
+
+This will open the config file with the vi editor. Use the arrow keys to navigate the config, and the "i" command to insert new text (or edit existing text). This is called "insert mode". To commit changes and exit, hit the <escape> key, and then enter <colon> w q .
+
+```
+<escape>
+:wq
+```
 
 You will then need to confirm that the a few things are configured correctly. They are:
 - # of Cameras (for digital, for analog it's used for the camera port index).
