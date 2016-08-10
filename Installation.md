@@ -89,7 +89,7 @@ For configuration the cameras have a web interface, as follows, using Internet E
 2. Date & Time: Set the "SNTP/NTP Server" to "1.1.1.9" and "Sync Time" to "1 Hour"
 3. Network -> RTP: Set both "RTSP Authentication" and "RTP B2 Frame" to "Disabled"
 4. IP Settings -> Connection Type: Choose "Static IP Address", and set "IP Address" to "1.1.1.N" where N is your camera index. Set "Subnet Mask" to "255.255.255.0". Set "Gateway" to "1.1.1.254"
-5. Video -> Video: Set "H.265 Profile" to "High Profile", set "VGA Aspect Ratio" to "Auto Detected", set "Frame Rate" to "15", set "Video Bit Rate Mode" to "Variable Bit Rate", set "Quality" to "High".
+5. Video -> Video: Set "H.264 Profile" to "High Profile", set "VGA Aspect Ratio" to "Auto Detected", set "Frame Rate" to "15", set "Video Bit Rate Mode" to "Variable Bit Rate", set "Quality" to "High".
 
 ## The POE Camera network
 
