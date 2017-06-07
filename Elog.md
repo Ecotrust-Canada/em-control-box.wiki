@@ -22,5 +22,8 @@ See the MS Word Documentation prepared for this purpose. The Elog software isn't
 
 ## Submitting Data from the Elog
 
-In the Elog UI, trip page, use the dropdown to export or submit the Elog data. If exporting on a control box, a FAT32 USB drive will be detected and the Elog will be saved there. The Elog is also saved to the data drive for convenience.
+In the Elog UI, trip page, use the dropdown to export or submit the Elog data. If exporting on a control box, a FAT32 USB drive will be detected and the Elog will be saved there. Note: some new USB drives may be other formats (hfs, xfat) by default. The easiest way to be sure is to put it into a windows computer, and go My Computer -> right click -> format and choose FAT32.
+
+The Elog is also saved to the data drive and uploaded to the elog server for review and submission as part of the analysis (offload) scripts.
+
 
