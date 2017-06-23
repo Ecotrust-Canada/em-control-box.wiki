@@ -11,6 +11,10 @@
 ```
 sudo dd if=/dev/sda of=/dev/sdb count=27173 bs=1M
 ```
+If you're using an image file, do this instead (checking that sdb is the OS disk using the method above).
+```
+gunzip -c /mnt/usb/em-boot.gz | dd of=/dev/sdb conv=sync,noerror bs=64K
+```
 9. Turn the system off and remove all disks except the MSATA disk, when the above command completes.
 
 ### Configuring
