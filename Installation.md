@@ -46,6 +46,12 @@ At prompt type
 vi /etc/em.conf
 ```
 
+or
+
+```
+nano /etc/em.conf
+```
+
 This will open the config file with the vi editor. Use the arrow keys to navigate the config, and the "i" command to insert new text (or edit existing text). This is called "insert mode". To commit changes and exit, hit the <escape> key, and then enter <colon> w q .
 
 ```
